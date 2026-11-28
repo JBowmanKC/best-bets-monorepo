@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 465.41,
+  "currentBankroll": 420.13,
   "totalBets": 140,
-  "wins": 55,
-  "losses": 74,
+  "wins": 56,
+  "losses": 78,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 1896.5,
-  "totalProfit": -34.59,
-  "roi": -0.02,
+  "totalProfit": -79.87,
+  "roi": -0.0443,
   "peakBankroll": 500,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5294,
+    "strongWinRate": 0.5283,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0676,
+    "nhlRoi": -0.0799,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-11-27T22:54:23.859Z",
-    "totalResultsTracked": 129
+    "lastCalibrated": "2026-11-28T21:52:07.005Z",
+    "totalResultsTracked": 134
   },
   "bets": [
     {
@@ -5224,10 +5224,10 @@
         "composite": 74
       },
       "sportsbook": "BetMGM",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -26,
+      "bankrollAfter": 439.41,
+      "resolvedAt": "2026-11-28T21:52:06.464Z",
       "propType": "player_points",
       "playerName": "Roman Kantserov",
       "line": 0.5,
@@ -5250,10 +5250,10 @@
         "composite": 73
       },
       "sportsbook": "BetMGM",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 8.22,
+      "bankrollAfter": 447.63,
+      "resolvedAt": "2026-11-28T21:52:06.511Z",
       "propType": "player_points",
       "playerName": "Tage Thompson",
       "line": 0.5,
@@ -5274,7 +5274,8 @@
           "propType": "player_assists",
           "playerName": "Will Cuylle",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Ville Koivunen Under 0.5 Points",
@@ -5286,7 +5287,8 @@
           "propType": "player_points",
           "playerName": "Ville Koivunen",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Kyle Connor Over 0.5 Points",
@@ -5298,17 +5300,18 @@
           "propType": "player_points",
           "playerName": "Kyle Connor",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 174,
       "stakeAmount": 14,
       "potentialPayout": 38.36,
       "sportsbook": "BetMGM",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -14,
+      "bankrollAfter": 433.63,
+      "resolvedAt": "2026-11-28T21:52:06.699Z"
     },
     {
       "betId": "parlay-high-2026-11-27",
@@ -5325,7 +5328,8 @@
           "propType": "player_assists",
           "playerName": "Adam Fox",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Anton Frondell Under 0.5 Points",
@@ -5337,7 +5341,8 @@
           "propType": "player_points",
           "playerName": "Anton Frondell",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Kyle Connor Over 0.5 Points",
@@ -5349,7 +5354,8 @@
           "propType": "player_points",
           "playerName": "Kyle Connor",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Ville Koivunen Under 0.5 Points",
@@ -5361,7 +5367,8 @@
           "propType": "player_points",
           "playerName": "Ville Koivunen",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Will Cuylle Under 0.5 Assists",
@@ -5373,17 +5380,18 @@
           "propType": "player_assists",
           "playerName": "Will Cuylle",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 684,
       "stakeAmount": 3.5,
       "potentialPayout": 27.44,
       "sportsbook": "BetMGM",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -3.5,
+      "bankrollAfter": 430.13,
+      "resolvedAt": "2026-11-28T21:52:06.888Z"
     },
     {
       "betId": "parlay-double-2026-11-27",
@@ -5400,7 +5408,8 @@
           "propType": "player_assists",
           "playerName": "Will Cuylle",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Ville Koivunen Under 0.5 Points",
@@ -5412,17 +5421,18 @@
           "propType": "player_points",
           "playerName": "Ville Koivunen",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 101,
       "stakeAmount": 10,
       "potentialPayout": 20.1,
       "sportsbook": "BetMGM",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -10,
+      "bankrollAfter": 420.13,
+      "resolvedAt": "2026-11-28T21:52:06.962Z"
     },
     {
       "betId": "nhl-401892816-prop-seanwalker-player_shots_on_goal-2026-11-28",
