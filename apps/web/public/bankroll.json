@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 756.1,
+  "currentBankroll": 803.64,
   "totalBets": 117,
-  "wins": 46,
-  "losses": 67,
+  "wins": 47,
+  "losses": 68,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5249,
-  "totalProfit": 256.1,
-  "roi": 0.0502,
+  "totalProfit": 303.64,
+  "roi": 0.0588,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
     "eliteWinRate": 0.6286,
-    "strongWinRate": 0.5405,
+    "strongWinRate": 0.5526,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.0875,
+    "nflRoi": 0.0987,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-11-29T21:50:59.198Z",
-    "totalResultsTracked": 115
+    "lastCalibrated": "2026-12-01T04:47:59.183Z",
+    "totalResultsTracked": 117
   },
   "bets": [
     {
@@ -4530,10 +4530,10 @@
         "composite": 78
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 53.54,
+      "bankrollAfter": 809.64,
+      "resolvedAt": "2026-12-01T04:47:59.008Z",
       "propType": "player_pass_yards",
       "playerName": "Deshaun Watson",
       "line": 202.5,
@@ -4554,7 +4554,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Quinshon Judkins",
           "line": 7.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Dylan Sampson Over 20.5 Receiving Yards",
@@ -4566,7 +4567,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Dylan Sampson",
           "line": 20.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Ashton Jeanty Over 30.5 Receiving Yards",
@@ -4578,7 +4580,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Ashton Jeanty",
           "line": 30.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Tre Tucker Over 30.5 Receiving Yards",
@@ -4590,7 +4593,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Tre Tucker",
           "line": 30.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Jack Bech Under 26.5 Receiving Yards",
@@ -4602,17 +4606,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Jack Bech",
           "line": 26.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 2393,
       "stakeAmount": 6,
       "potentialPayout": 149.58,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -6,
+      "bankrollAfter": 803.64,
+      "resolvedAt": "2026-12-01T04:47:59.183Z"
     }
   ]
 }
