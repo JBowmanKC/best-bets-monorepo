@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 386.78,
-  "totalBets": 140,
+  "totalBets": 144,
   "wins": 58,
   "losses": 82,
   "pushes": 0,
   "voids": 0,
-  "totalStaked": 1896.5,
+  "totalStaked": 1942.5,
   "totalProfit": -113.22,
   "roi": -0.0597,
   "peakBankroll": 500,
@@ -5674,6 +5674,172 @@
       "profitLoss": -11,
       "bankrollAfter": 386.78,
       "resolvedAt": "2026-11-29T21:55:25.937Z"
+    },
+    {
+      "betId": "nhl-401892841-prop-connormcmichael-player_shots_on_goal-2026-12-02",
+      "date": "2026-12-02",
+      "sport": "nhl",
+      "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+      "pickLabel": "Connor McMichael Under 1.5",
+      "odds": -110,
+      "stakeAmount": 15.5,
+      "potentialPayout": 29.59,
+      "estimatedWinPct": 0.588,
+      "impliedWinPct": 0.524,
+      "evEdge": 0.065,
+      "tier": "strong",
+      "scores": {
+        "composite": 74
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_shots_on_goal",
+      "playerName": "Connor McMichael",
+      "line": 1.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "nhl-401892842-prop-lawsoncrouse-player_assists-2026-12-02",
+      "date": "2026-12-02",
+      "sport": "nhl",
+      "matchup": "Winnipeg Jets @ Utah Mammoth",
+      "pickLabel": "Lawson Crouse Under 0.5",
+      "odds": -330,
+      "stakeAmount": 13,
+      "potentialPayout": 16.94,
+      "estimatedWinPct": 0.793,
+      "impliedWinPct": 0.767,
+      "evEdge": 0.026,
+      "tier": "strong",
+      "scores": {
+        "composite": 69
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_assists",
+      "playerName": "Lawson Crouse",
+      "line": 0.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-high-2026-12-02",
+      "date": "2026-12-02",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Jake Neighbours Over 0.5 Assists",
+          "odds": 140,
+          "sport": "nhl",
+          "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+          "date": "2026-12-03",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Jake Neighbours",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Kris Letang Over 1.5 Shots on Goal",
+          "odds": -110,
+          "sport": "nhl",
+          "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+          "date": "2026-12-03",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Kris Letang",
+          "line": 1.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Ben Kindel Over 1.5 Shots on Goal",
+          "odds": -190,
+          "sport": "nhl",
+          "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+          "date": "2026-12-03",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Ben Kindel",
+          "line": 1.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Jimmy Snuggerud Over 0.5 Points",
+          "odds": -165,
+          "sport": "nhl",
+          "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+          "date": "2026-12-03",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Jimmy Snuggerud",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Bryan Rust Under 2.5 Shots on Goal",
+          "odds": -175,
+          "sport": "nhl",
+          "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+          "date": "2026-12-03",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Bryan Rust",
+          "line": 2.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 1665,
+      "stakeAmount": 3,
+      "potentialPayout": 52.95,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-double-2026-12-02",
+      "date": "2026-12-02",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Connor McMichael Under 1.5 Shots on Goal",
+          "odds": -110,
+          "sport": "nhl",
+          "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+          "date": "2026-12-03",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Connor McMichael",
+          "line": 1.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Lawson Crouse Under 0.5 Assists",
+          "odds": -330,
+          "sport": "nhl",
+          "matchup": "Winnipeg Jets @ Utah Mammoth",
+          "date": "2026-12-03",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Lawson Crouse",
+          "line": 0.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 149,
+      "stakeAmount": 14.5,
+      "potentialPayout": 36.11,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
