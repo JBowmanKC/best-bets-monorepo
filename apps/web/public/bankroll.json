@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 803.64,
-  "totalBets": 117,
+  "totalBets": 119,
   "wins": 47,
   "losses": 68,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 5249,
+  "totalStaked": 5302,
   "totalProfit": 303.64,
   "roi": 0.0588,
   "peakBankroll": 1604.13,
@@ -4618,6 +4618,107 @@
       "profitLoss": -6,
       "bankrollAfter": 803.64,
       "resolvedAt": "2026-12-01T04:47:59.183Z"
+    },
+    {
+      "betId": "nfl-401873096-prop-kyrenwilliams-player_rush_yards-2026-12-03",
+      "date": "2026-12-03",
+      "sport": "nfl",
+      "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+      "pickLabel": "Kyren Williams Over 38.5",
+      "odds": -115,
+      "stakeAmount": 46.5,
+      "potentialPayout": 86.93,
+      "estimatedWinPct": 0.624,
+      "impliedWinPct": 0.535,
+      "evEdge": 0.09,
+      "tier": "strong",
+      "scores": {
+        "composite": 76
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_rush_yards",
+      "playerName": "Kyren Williams",
+      "line": 38.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "parlay-high-2026-12-03",
+      "date": "2026-12-03",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Max Klare Under 7.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+          "date": "2026-12-04",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Max Klare",
+          "line": 7.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Tyler Higbee Under 29.5 Receiving Yards",
+          "odds": -111,
+          "sport": "nfl",
+          "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+          "date": "2026-12-04",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Tyler Higbee",
+          "line": 29.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Colby Parkinson Under 22.5 Receiving Yards",
+          "odds": -110,
+          "sport": "nfl",
+          "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+          "date": "2026-12-04",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Colby Parkinson",
+          "line": 22.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Emmett Johnson Over 15.5 Receiving Yards",
+          "odds": -108,
+          "sport": "nfl",
+          "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+          "date": "2026-12-04",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Emmett Johnson",
+          "line": 15.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Kenneth Walker III Over 63.5 Rushing Yards",
+          "odds": -110,
+          "sport": "nfl",
+          "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+          "date": "2026-12-04",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Kenneth Walker III",
+          "line": 63.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 2405,
+      "stakeAmount": 6.5,
+      "potentialPayout": 162.82,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
