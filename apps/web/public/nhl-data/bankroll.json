@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 386.78,
+  "currentBankroll": 357.72,
   "totalBets": 144,
-  "wins": 58,
-  "losses": 82,
+  "wins": 59,
+  "losses": 85,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 1942.5,
-  "totalProfit": -113.22,
-  "roi": -0.0597,
+  "totalProfit": -142.28,
+  "roi": -0.0732,
   "peakBankroll": 500,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5357,
+    "strongWinRate": 0.5345,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0746,
+    "nhlRoi": -0.0819,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-02T12:38:10.237Z",
-    "totalResultsTracked": 140
+    "lastCalibrated": "2026-12-03T16:50:10.088Z",
+    "totalResultsTracked": 144
   },
   "bets": [
     {
@@ -5692,10 +5692,10 @@
         "composite": 74
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -15.5,
+      "bankrollAfter": 371.28,
+      "resolvedAt": "2026-12-03T16:50:09.629Z",
       "propType": "player_shots_on_goal",
       "playerName": "Connor McMichael",
       "line": 1.5,
@@ -5718,10 +5718,10 @@
         "composite": 69
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 3.94,
+      "bankrollAfter": 375.22,
+      "resolvedAt": "2026-12-03T16:50:09.774Z",
       "propType": "player_assists",
       "playerName": "Lawson Crouse",
       "line": 0.5,
@@ -5742,7 +5742,8 @@
           "propType": "player_assists",
           "playerName": "Jake Neighbours",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Kris Letang Over 1.5 Shots on Goal",
@@ -5754,7 +5755,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Kris Letang",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Ben Kindel Over 1.5 Shots on Goal",
@@ -5766,7 +5768,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Ben Kindel",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Jimmy Snuggerud Over 0.5 Points",
@@ -5778,7 +5781,8 @@
           "propType": "player_points",
           "playerName": "Jimmy Snuggerud",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Bryan Rust Under 2.5 Shots on Goal",
@@ -5790,17 +5794,18 @@
           "propType": "player_shots_on_goal",
           "playerName": "Bryan Rust",
           "line": 2.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 1665,
       "stakeAmount": 3,
       "potentialPayout": 52.95,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -3,
+      "bankrollAfter": 372.22,
+      "resolvedAt": "2026-12-03T16:50:10.005Z"
     },
     {
       "betId": "parlay-double-2026-12-02",
@@ -5817,7 +5822,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Connor McMichael",
           "line": 1.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Lawson Crouse Under 0.5 Assists",
@@ -5829,17 +5835,18 @@
           "propType": "player_assists",
           "playerName": "Lawson Crouse",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 149,
       "stakeAmount": 14.5,
       "potentialPayout": 36.11,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -14.5,
+      "bankrollAfter": 357.72,
+      "resolvedAt": "2026-12-03T16:50:10.087Z"
     }
   ]
 }
