@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 803.64,
+  "currentBankroll": 750.64,
   "totalBets": 119,
   "wins": 47,
-  "losses": 68,
+  "losses": 70,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5302,
-  "totalProfit": 303.64,
-  "roi": 0.0588,
+  "totalProfit": 250.64,
+  "roi": 0.048,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
     "eliteWinRate": 0.6286,
-    "strongWinRate": 0.5526,
+    "strongWinRate": 0.5385,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.0987,
+    "nflRoi": 0.087,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-03T16:41:31.396Z",
-    "totalResultsTracked": 117
+    "lastCalibrated": "2026-12-04T22:03:38.392Z",
+    "totalResultsTracked": 119
   },
   "bets": [
     {
@@ -4636,10 +4636,10 @@
         "composite": 76
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -46.5,
+      "bankrollAfter": 757.14,
+      "resolvedAt": "2026-12-04T22:03:38.180Z",
       "propType": "player_rush_yards",
       "playerName": "Kyren Williams",
       "line": 38.5,
@@ -4660,7 +4660,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Max Klare",
           "line": 7.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Tyler Higbee Under 29.5 Receiving Yards",
@@ -4672,7 +4673,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Tyler Higbee",
           "line": 29.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Colby Parkinson Under 22.5 Receiving Yards",
@@ -4684,7 +4686,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Colby Parkinson",
           "line": 22.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Emmett Johnson Over 15.5 Receiving Yards",
@@ -4696,7 +4699,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Emmett Johnson",
           "line": 15.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Kenneth Walker III Over 63.5 Rushing Yards",
@@ -4708,17 +4712,18 @@
           "propType": "player_rush_yards",
           "playerName": "Kenneth Walker III",
           "line": 63.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2405,
       "stakeAmount": 6.5,
       "potentialPayout": 162.82,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -6.5,
+      "bankrollAfter": 750.64,
+      "resolvedAt": "2026-12-04T22:03:38.391Z"
     }
   ]
 }
