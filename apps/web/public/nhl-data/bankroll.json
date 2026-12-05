@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 357.72,
+  "currentBankroll": 363.28,
   "totalBets": 156,
-  "wins": 59,
-  "losses": 85,
+  "wins": 62,
+  "losses": 88,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2076.5,
-  "totalProfit": -142.28,
-  "roi": -0.0732,
+  "totalProfit": -136.72,
+  "roi": -0.0682,
   "peakBankroll": 500,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5345,
+    "strongWinRate": 0.5246,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0819,
+    "nhlRoi": -0.0926,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-04T22:09:18.341Z",
-    "totalResultsTracked": 144
+    "lastCalibrated": "2026-12-05T21:59:27.674Z",
+    "totalResultsTracked": 150
   },
   "bets": [
     {
@@ -5865,10 +5865,10 @@
         "composite": 75
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -16.5,
+      "bankrollAfter": 341.22,
+      "resolvedAt": "2026-12-05T21:59:27.123Z",
       "propType": "player_points",
       "playerName": "Simon Holmstrom",
       "line": 0.5,
@@ -5891,10 +5891,10 @@
         "composite": 77
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 13.65,
+      "bankrollAfter": 354.87,
+      "resolvedAt": "2026-12-05T21:59:27.238Z",
       "propType": "player_points",
       "playerName": "Mason McTavish",
       "line": 0.5,
@@ -5917,10 +5917,10 @@
         "composite": 69
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -15,
+      "bankrollAfter": 339.87,
+      "resolvedAt": "2026-12-05T21:59:27.296Z",
       "propType": "player_shots_on_goal",
       "playerName": "Filip Hronek",
       "line": 1.5,
@@ -5941,7 +5941,8 @@
           "propType": "player_assists",
           "playerName": "Mason McTavish",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Tony DeAngelo Under 0.5 Assists",
@@ -5953,7 +5954,8 @@
           "propType": "player_assists",
           "playerName": "Tony DeAngelo",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Rasmus Dahlin Over 0.5 Points",
@@ -5965,17 +5967,18 @@
           "propType": "player_points",
           "playerName": "Rasmus Dahlin",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 215,
       "stakeAmount": 7.5,
       "potentialPayout": 23.63,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 16.13,
+      "bankrollAfter": 356,
+      "resolvedAt": "2026-12-05T21:59:27.394Z"
     },
     {
       "betId": "parlay-high-2026-12-04",
@@ -5992,7 +5995,8 @@
           "propType": "player_points",
           "playerName": "Pavel Buchnevich",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "void"
         },
         {
           "pickLabel": "Jake Neighbours Over 0.5 Assists",
@@ -6004,7 +6008,8 @@
           "propType": "player_assists",
           "playerName": "Jake Neighbours",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "St. Louis Blues ML",
@@ -6012,7 +6017,8 @@
           "sport": "nhl",
           "matchup": "Chicago Blackhawks @ St. Louis Blues",
           "date": "2026-12-05",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "win"
         },
         {
           "pickLabel": "Rasmus Dahlin Over 0.5 Points",
@@ -6024,7 +6030,8 @@
           "propType": "player_points",
           "playerName": "Rasmus Dahlin",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Tony DeAngelo Under 0.5 Assists",
@@ -6036,17 +6043,18 @@
           "propType": "player_assists",
           "playerName": "Tony DeAngelo",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 1095,
       "stakeAmount": 2,
       "potentialPayout": 23.9,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -2,
+      "bankrollAfter": 354,
+      "resolvedAt": "2026-12-05T21:59:27.502Z"
     },
     {
       "betId": "parlay-double-2026-12-04",
@@ -6063,7 +6071,8 @@
           "propType": "player_assists",
           "playerName": "Mason McTavish",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Tony DeAngelo Under 0.5 Assists",
@@ -6075,17 +6084,18 @@
           "propType": "player_assists",
           "playerName": "Tony DeAngelo",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 116,
       "stakeAmount": 8,
       "potentialPayout": 17.28,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 9.28,
+      "bankrollAfter": 363.28,
+      "resolvedAt": "2026-12-05T21:59:27.566Z"
     },
     {
       "betId": "nhl-401892869-prop-artemipanarin-player_points-2026-12-05",
