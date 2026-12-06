@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 750.64,
-  "totalBets": 119,
+  "totalBets": 121,
   "wins": 47,
   "losses": 70,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 5302,
+  "totalStaked": 5368.5,
   "totalProfit": 250.64,
   "roi": 0.048,
   "peakBankroll": 1604.13,
@@ -4724,6 +4724,103 @@
       "profitLoss": -6.5,
       "bankrollAfter": 750.64,
       "resolvedAt": "2026-12-04T22:03:38.391Z"
+    },
+    {
+      "betId": "nfl-401873107-prop-masonrudolph-player_pass_yards-2026-12-06",
+      "date": "2026-12-06",
+      "sport": "nfl",
+      "matchup": "Houston Texans @ Pittsburgh Steelers",
+      "pickLabel": "Mason Rudolph Under 159.5",
+      "odds": -111,
+      "stakeAmount": 60,
+      "potentialPayout": 114.05,
+      "estimatedWinPct": 0.62,
+      "impliedWinPct": 0.526,
+      "evEdge": 0.094,
+      "tier": "strong",
+      "scores": {
+        "composite": 79
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_pass_yards",
+      "playerName": "Mason Rudolph",
+      "line": 159.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-high-2026-12-06",
+      "date": "2026-12-06",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "David Montgomery Over 9.5 Receiving Yards",
+          "odds": -112,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Pittsburgh Steelers",
+          "date": "2026-12-07",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "David Montgomery",
+          "line": 9.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Pat Freiermuth Over 15.5 Receiving Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Pittsburgh Steelers",
+          "date": "2026-12-07",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Pat Freiermuth",
+          "line": 15.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Nico Collins Over 57.5 Receiving Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Pittsburgh Steelers",
+          "date": "2026-12-07",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Nico Collins",
+          "line": 57.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Pittsburgh Steelers ML",
+          "odds": 111,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Pittsburgh Steelers",
+          "date": "2026-12-07",
+          "sportsbook": "DraftKings"
+        },
+        {
+          "pickLabel": "Germie Bernard Over 22.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Pittsburgh Steelers",
+          "date": "2026-12-07",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Germie Bernard",
+          "line": 22.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 2564,
+      "stakeAmount": 6.5,
+      "potentialPayout": 173.16,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
