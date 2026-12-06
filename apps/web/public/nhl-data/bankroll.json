@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 363.28,
+  "currentBankroll": 422.43,
   "totalBets": 156,
-  "wins": 62,
-  "losses": 88,
+  "wins": 67,
+  "losses": 89,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2076.5,
-  "totalProfit": -136.72,
-  "roi": -0.0682,
+  "totalProfit": -77.57,
+  "roi": -0.0374,
   "peakBankroll": 500,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5246,
+    "strongWinRate": 0.5469,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0926,
+    "nhlRoi": -0.0745,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-05T21:59:27.674Z",
-    "totalResultsTracked": 150
+    "lastCalibrated": "2026-12-06T22:02:48.488Z",
+    "totalResultsTracked": 156
   },
   "bets": [
     {
@@ -6114,10 +6114,10 @@
         "composite": 75
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 8.05,
+      "bankrollAfter": 371.33,
+      "resolvedAt": "2026-12-06T22:02:47.741Z",
       "propType": "player_points",
       "playerName": "Artemi Panarin",
       "line": 0.5,
@@ -6140,10 +6140,10 @@
         "composite": 78
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 7.4,
+      "bankrollAfter": 378.73,
+      "resolvedAt": "2026-12-06T22:02:48.155Z",
       "propType": "player_points",
       "playerName": "Sam Steel",
       "line": 0.5,
@@ -6166,10 +6166,10 @@
         "composite": 71
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 5.11,
+      "bankrollAfter": 383.84,
+      "resolvedAt": "2026-12-06T22:02:48.214Z",
       "propType": "player_points",
       "playerName": "Quinn Hughes",
       "line": 0.5,
@@ -6190,7 +6190,8 @@
           "propType": "player_points",
           "playerName": "Sam Steel",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Artemi Panarin Over 0.5 Points",
@@ -6202,7 +6203,8 @@
           "propType": "player_points",
           "playerName": "Artemi Panarin",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Quinn Hughes Over 0.5 Points",
@@ -6214,17 +6216,18 @@
           "propType": "player_points",
           "playerName": "Quinn Hughes",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 197,
       "stakeAmount": 18.5,
       "potentialPayout": 54.95,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 36.45,
+      "bankrollAfter": 420.29,
+      "resolvedAt": "2026-12-06T22:02:48.342Z"
     },
     {
       "betId": "parlay-high-2026-12-05",
@@ -6241,7 +6244,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Michael McCarron",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Jason Robertson Over 1.5 Points",
@@ -6253,7 +6257,8 @@
           "propType": "player_points",
           "playerName": "Jason Robertson",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Alex Laferriere Over 0.5 Points",
@@ -6265,7 +6270,8 @@
           "propType": "player_points",
           "playerName": "Alex Laferriere",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Miro Heiskanen Over 0.5 Points",
@@ -6277,7 +6283,8 @@
           "propType": "player_points",
           "playerName": "Miro Heiskanen",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Los Angeles Kings ML",
@@ -6285,17 +6292,18 @@
           "sport": "nhl",
           "matchup": "Utah Mammoth @ Los Angeles Kings",
           "date": "2026-12-06",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "win"
         }
       ],
       "combinedOdds": 2512,
       "stakeAmount": 2,
       "potentialPayout": 52.24,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -2,
+      "bankrollAfter": 418.29,
+      "resolvedAt": "2026-12-06T22:02:48.487Z"
     },
     {
       "betId": "parlay-double-2026-12-05",
@@ -6308,7 +6316,8 @@
           "sport": "nhl",
           "matchup": "Dallas Stars @ Vancouver Canucks",
           "date": "2026-12-06",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "win"
         },
         {
           "pickLabel": "Minnesota Wild ML",
@@ -6316,17 +6325,18 @@
           "sport": "nhl",
           "matchup": "Philadelphia Flyers @ Minnesota Wild",
           "date": "2026-12-06",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "win"
         }
       ],
       "combinedOdds": 92,
       "stakeAmount": 4.5,
       "potentialPayout": 8.64,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 4.14,
+      "bankrollAfter": 422.43,
+      "resolvedAt": "2026-12-06T22:02:48.488Z"
     }
   ]
 }
