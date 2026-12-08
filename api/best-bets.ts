@@ -3414,6 +3414,109 @@ async function fetchNflGameInjuries(eventId: string): Promise<NflGameInjuries> {
   return { concerningByName, byTeam };
 }
 
+// ─── Weather (open-air stadiums only) ───────────────────────────────────────
+//
+// Rain and wind make passing and catching measurably harder — a wet ball is
+// harder to grip and throw, and wind pushes deep/intermediate throws off
+// their mark — while run-heavy game plans become relatively more attractive
+// for both offenses. This only ever matters at open-air stadiums: a dome or
+// a retractable roof is closed in anything but good weather specifically to
+// avoid this, so there is no point fetching a forecast for one.
+//
+// City-level lat/lon is precise enough for an hourly forecast; this is never
+// meant to resolve finer than "will it be windy/wet during the game."
+const NFL_OUTDOOR_STADIUMS: Record<string, { lat: number; lon: number }> = {
+  BUF: { lat: 42.7738, lon: -78.7870 },
+  MIA: { lat: 25.9580, lon: -80.2389 },
+  NE: { lat: 42.0909, lon: -71.2643 },
+  NYJ: { lat: 40.8135, lon: -74.0744 },
+  NYG: { lat: 40.8135, lon: -74.0744 },
+  PHI: { lat: 39.9008, lon: -75.1675 },
+  PIT: { lat: 40.4468, lon: -80.0158 },
+  BAL: { lat: 39.2780, lon: -76.6227 },
+  CIN: { lat: 39.0955, lon: -84.5161 },
+  CLE: { lat: 41.5061, lon: -81.6995 },
+  DEN: { lat: 39.7439, lon: -105.0201 },
+  KC: { lat: 39.0489, lon: -94.4839 },
+  SEA: { lat: 47.5952, lon: -122.3316 },
+  SF: { lat: 37.4030, lon: -121.9700 },
+  TB: { lat: 27.9759, lon: -82.5033 },
+  TEN: { lat: 36.1665, lon: -86.7713 },
+  WSH: { lat: 38.9076, lon: -76.8645 },
+  CHI: { lat: 41.8623, lon: -87.6167 },
+  GB: { lat: 44.5013, lon: -88.0622 },
+  JAX: { lat: 30.3239, lon: -81.6373 },
+  CAR: { lat: 35.2258, lon: -80.8528 },
+};
+
+/** Precipitation chance/wind strong enough to meaningfully hurt passing — thresholds are deliberately conservative: this should flag a genuinely bad-weather game, not every overcast one. */
+const WEATHER_RAIN_PROB_THRESHOLD = 50;
+const WEATHER_WIND_MPH_THRESHOLD = 15;
+
+interface NflGameWeather {
+  badPassingWeather: boolean;
+  precipProbPct: number;
+  windMph: number;
+}
+
+/**
+ * Open-Meteo (free, no API key) hourly forecast for the home team's stadium
+ * at kickoff, home stadium only — the game is played at one location
+ * regardless of which team is "away". Returns null for a dome/retractable
+ * roof (see NFL_OUTDOOR_STADIUMS) or whenever the forecast can't be
+ * resolved, in which case callers treat the game as weather-neutral, same
+ * as every other best-effort fetch in this file.
+ */
+async function fetchNflGameWeather(homeTeamAbbr: string, startTimeIso: string): Promise<NflGameWeather | null> {
+  const stadium = NFL_OUTDOOR_STADIUMS[homeTeamAbbr];
+  if (!stadium) return null;
+
+  try {
+    const kickoff = new Date(startTimeIso);
+    const date = kickoff.toISOString().slice(0, 10);
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${stadium.lat}&longitude=${stadium.lon}`
+      + `&hourly=precipitation_probability,wind_speed_10m&wind_speed_unit=mph`
+      + `&start_date=${date}&end_date=${date}&timezone=UTC`;
+    const data = await fetchJson(url);
+
+    const times: string[] = data?.hourly?.time ?? [];
+    const kickoffHour = `${kickoff.toISOString().slice(0, 13)}:00`;
+    const idx = times.indexOf(kickoffHour);
+    if (idx === -1) return null;
+
+    const precipProbPct = Number(data.hourly.precipitation_probability?.[idx]);
+    const windMph = Number(data.hourly.wind_speed_10m?.[idx]);
+    if (!Number.isFinite(precipProbPct) || !Number.isFinite(windMph)) return null;
+
+    return {
+      precipProbPct, windMph,
+      badPassingWeather: precipProbPct >= WEATHER_RAIN_PROB_THRESHOLD || windMph >= WEATHER_WIND_MPH_THRESHOLD,
+    };
+  } catch (e) {
+    console.warn(`fetchNflGameWeather(${homeTeamAbbr}) failed:`, e);
+    return null;
+  }
+}
+
+/**
+ * Nudges a prop's matchup score for bad weather at an open-air stadium:
+ * tougher for the passing game (pass/receiving yards), easier for the
+ * ground game (rush yards) as offenses lean run-heavy. Kept modest and
+ * capped within matchupScoreForNflProp's own 20-90 range, same philosophy
+ * as the injury bump it's layered alongside — a real but secondary signal,
+ * not a substitute for the season-long defense numbers.
+ */
+function applyWeatherToMatchupScore(score: number, propType: PropType, weather: NflGameWeather | null): number {
+  if (!weather?.badPassingWeather) return score;
+  if (propType === "player_pass_yards" || propType === "player_receiving_yards") {
+    return Math.min(90, Math.max(20, score - 12));
+  }
+  if (propType === "player_rush_yards") {
+    return Math.min(90, Math.max(20, score + 8));
+  }
+  return score;
+}
+
 /** All (player, propType) candidates OddsAPI actually offered a line for in one NFL game, scored against that player's game log. */
 async function buildNflPropsForGame(
   game: RawGame,
@@ -3443,10 +3546,11 @@ async function buildNflPropsForGame(
   }
   if (propTypesByPlayer.size === 0) return [];
 
-  const [homeRoster, awayRoster, injuries] = await Promise.all([
+  const [homeRoster, awayRoster, injuries, weather] = await Promise.all([
     fetchNflRosterOffense(game.homeTeamId),
     fetchNflRosterOffense(game.awayTeamId),
     fetchNflGameInjuries(game.id),
+    fetchNflGameWeather(game.homeTeamAbbr, game.startTime),
   ]);
   const rosterByName = new Map<string, { player: NflRosterPlayer; isHome: boolean }>();
   for (const player of homeRoster) rosterByName.set(normalizeTeamName(player.fullName), { player, isHome: true });
@@ -3469,7 +3573,10 @@ async function buildNflPropsForGame(
     for (const propType of propTypes) {
       const oddsEntries = propOddsMap.get(`${playerName}-${propType}`);
       if (!oddsEntries || oddsEntries.length === 0) continue;
-      const matchupScore = matchupScoreForNflProp(propType, oppAllowed, leagueAvg, injuries.byTeam.get(opponent));
+      const matchupScore = applyWeatherToMatchupScore(
+        matchupScoreForNflProp(propType, oppAllowed, leagueAvg, injuries.byTeam.get(opponent)),
+        propType, weather
+      );
       const opponentRankContext = nflDefenseRankContext(propType, oppAbbr, defenseStats);
       const candidates = oddsEntries
         .map(oddsEntry => scoreProp(
@@ -3484,6 +3591,16 @@ async function buildNflPropsForGame(
           log, oddsEntry, matchupScore, gameCtx, bankrollState, opponentRankContext
         ))
         .filter((p): p is PropPick => p !== null);
+      // Weather is folded into the matchup score above (feeds both the
+      // estimate and the rationale's "tough/favorable matchup" framing via
+      // scoreProp), but a bettor reading the dashboard should see the actual
+      // reason, not just an unexplained matchup shift.
+      if (weather?.badPassingWeather && (propType === "player_pass_yards" || propType === "player_receiving_yards" || propType === "player_rush_yards")) {
+        const direction = propType === "player_rush_yards" ? "favors the run game" : "may suppress passing production";
+        for (const c of candidates) {
+          c.rationale += ` Forecast at kickoff: ${Math.round(weather.windMph)}mph wind, ${Math.round(weather.precipProbPct)}% precip chance — ${direction}.`;
+        }
+      }
       props.push(...propPicksFor(candidates));
     }
   }));
