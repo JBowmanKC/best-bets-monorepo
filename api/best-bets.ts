@@ -1915,6 +1915,37 @@ async function fetchMlbGames(date: string): Promise<SportResult> {
   }
 }
 
+/**
+ * Current win/loss streak per NFL team (ESPN standings' "streak" stat —
+ * positive = games won in a row, negative = games lost in a row), keyed by
+ * normalized team display name. Best-effort: the moneyline momentum factor
+ * falls back to the series-advantage half of its formula (same as before)
+ * when this comes back empty.
+ */
+async function fetchNflStreaks(): Promise<Map<string, number>> {
+  const map = new Map<string, number>();
+  try {
+    const data = await fetchJson("https://site.api.espn.com/apis/v2/sports/football/nfl/standings");
+    const entries: any[] = (data.children ?? []).flatMap((c: any) => c.standings?.entries ?? []);
+    for (const e of entries) {
+      const streak = Number((e.stats ?? []).find((s: any) => s.name === "streak")?.value);
+      if (!e.team?.displayName || !Number.isFinite(streak)) continue;
+      map.set(normalizeTeamName(e.team.displayName), streak);
+    }
+  } catch (e) {
+    console.warn("fetchNflStreaks failed:", e);
+  }
+  return map;
+}
+
+/** A signed ESPN streak (+3 = won last 3, -2 = lost last 2) to the most-recent-first W/L array scoreMomentum expects. */
+function signedStreakToForm(streak: number | undefined): ("W" | "L")[] {
+  if (!Number.isFinite(streak) || streak === 0) return [];
+  const letter: "W" | "L" = streak! > 0 ? "W" : "L";
+  const count = Math.min(Math.abs(streak!), 5);
+  return Array(count).fill(letter);
+}
+
 async function fetchEspnGames(sport: "nfl" | "nhl", date: string): Promise<SportResult> {
   const label = SPORT_LABELS[sport];
   const path = sport === "nfl" ? "football/nfl" : "hockey/nhl";
@@ -1940,6 +1971,12 @@ async function fetchEspnGames(sport: "nfl" | "nhl", date: string): Promise<Sport
       return { wins, losses, winPct: wins + losses > 0 ? wins / (wins + losses) : 0.5 };
     };
 
+    // NFL only: real last-5 form instead of the permanently-neutral
+    // placeholder below — see fetchNflStreaks. NHL is untouched here (out
+    // of scope for this fix; it still falls back to the series-advantage
+    // half of the momentum formula).
+    const streakByTeam = sport === "nfl" ? await fetchNflStreaks() : new Map<string, number>();
+
     const games: ScheduledGame[] = events.map(e => {
       const comp = e.competitions?.[0];
       const competitors: any[] = comp?.competitors ?? [];
@@ -1960,11 +1997,8 @@ async function fetchEspnGames(sport: "nfl" | "nhl", date: string): Promise<Sport
         venue: comp?.venue?.fullName ?? "",
         homeRecord: parseRecord(home),
         awayRecord: parseRecord(away),
-        // ESPN's scoreboard endpoint doesn't expose per-team game logs, so
-        // recent form is left empty here — the momentum factor falls back
-        // to the series-advantage half of its formula.
-        homeRecentForm: [],
-        awayRecentForm: [],
+        homeRecentForm: signedStreakToForm(streakByTeam.get(normalizeTeamName(home?.team?.displayName ?? ""))),
+        awayRecentForm: signedStreakToForm(streakByTeam.get(normalizeTeamName(away?.team?.displayName ?? ""))),
         homeSeriesWins: 0,
         awaySeriesWins: 0,
         notes: "",
