@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 684.14,
-  "totalBets": 121,
+  "totalBets": 123,
   "wins": 47,
   "losses": 72,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 5368.5,
+  "totalStaked": 5427.5,
   "totalProfit": 184.14,
   "roi": 0.0348,
   "peakBankroll": 1604.13,
@@ -4826,6 +4826,107 @@
       "profitLoss": -6.5,
       "bankrollAfter": 684.14,
       "resolvedAt": "2026-12-08T03:39:36.147Z"
+    },
+    {
+      "betId": "nfl-401873109-prop-hunterhenry-player_receiving_yards-2026-12-10",
+      "date": "2026-12-10",
+      "sport": "nfl",
+      "matchup": "Minnesota Vikings @ New England Patriots",
+      "pickLabel": "Hunter Henry Over 21.5",
+      "odds": -114,
+      "stakeAmount": 54.5,
+      "potentialPayout": 102.31,
+      "estimatedWinPct": 0.657,
+      "impliedWinPct": 0.533,
+      "evEdge": 0.125,
+      "tier": "elite",
+      "scores": {
+        "composite": 81
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_receiving_yards",
+      "playerName": "Hunter Henry",
+      "line": 21.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "parlay-high-2026-12-10",
+      "date": "2026-12-10",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Mack Hollins Over 30.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Minnesota Vikings @ New England Patriots",
+          "date": "2026-12-11",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Mack Hollins",
+          "line": 30.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "T.J. Hockenson Over 40.5 Receiving Yards",
+          "odds": -112,
+          "sport": "nfl",
+          "matchup": "Minnesota Vikings @ New England Patriots",
+          "date": "2026-12-11",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "T.J. Hockenson",
+          "line": 40.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Romeo Doubs Over 22.5 Receiving Yards",
+          "odds": -111,
+          "sport": "nfl",
+          "matchup": "Minnesota Vikings @ New England Patriots",
+          "date": "2026-12-11",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Romeo Doubs",
+          "line": 22.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Justin Jefferson Under 88.5 Receiving Yards",
+          "odds": -112,
+          "sport": "nfl",
+          "matchup": "Minnesota Vikings @ New England Patriots",
+          "date": "2026-12-11",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Justin Jefferson",
+          "line": 88.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Corey Kiner Over 19.5 Rushing Yards",
+          "odds": -108,
+          "sport": "nfl",
+          "matchup": "Minnesota Vikings @ New England Patriots",
+          "date": "2026-12-11",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Corey Kiner",
+          "line": 19.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 2362,
+      "stakeAmount": 4.5,
+      "potentialPayout": 110.79,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
