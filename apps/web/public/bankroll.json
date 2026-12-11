@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 684.14,
+  "currentBankroll": 727.45,
   "totalBets": 123,
-  "wins": 47,
-  "losses": 72,
+  "wins": 48,
+  "losses": 73,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5427.5,
-  "totalProfit": 184.14,
-  "roi": 0.0348,
+  "totalProfit": 227.45,
+  "roi": 0.0426,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
-    "eliteWinRate": 0.6286,
+    "eliteWinRate": 0.6389,
     "strongWinRate": 0.525,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.0723,
+    "nflRoi": 0.0821,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-10T05:06:34.558Z",
-    "totalResultsTracked": 121
+    "lastCalibrated": "2026-12-11T07:11:14.520Z",
+    "totalResultsTracked": 123
   },
   "bets": [
     {
@@ -4844,10 +4844,10 @@
         "composite": 81
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 47.81,
+      "bankrollAfter": 731.95,
+      "resolvedAt": "2026-12-11T07:11:14.379Z",
       "propType": "player_receiving_yards",
       "playerName": "Hunter Henry",
       "line": 21.5,
@@ -4868,7 +4868,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Mack Hollins",
           "line": 30.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "T.J. Hockenson Over 40.5 Receiving Yards",
@@ -4880,7 +4881,8 @@
           "propType": "player_receiving_yards",
           "playerName": "T.J. Hockenson",
           "line": 40.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Romeo Doubs Over 22.5 Receiving Yards",
@@ -4892,7 +4894,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Romeo Doubs",
           "line": 22.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Justin Jefferson Under 88.5 Receiving Yards",
@@ -4904,7 +4907,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Justin Jefferson",
           "line": 88.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Corey Kiner Over 19.5 Rushing Yards",
@@ -4916,17 +4920,18 @@
           "propType": "player_rush_yards",
           "playerName": "Corey Kiner",
           "line": 19.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2362,
       "stakeAmount": 4.5,
       "potentialPayout": 110.79,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -4.5,
+      "bankrollAfter": 727.45,
+      "resolvedAt": "2026-12-11T07:11:14.519Z"
     }
   ]
 }
