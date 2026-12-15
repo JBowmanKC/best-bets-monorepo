@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 422.43,
-  "totalBets": 156,
+  "totalBets": 162,
   "wins": 67,
   "losses": 89,
   "pushes": 0,
   "voids": 0,
-  "totalStaked": 2076.5,
+  "totalStaked": 2161,
   "totalProfit": -77.57,
   "roi": -0.0374,
   "peakBankroll": 500,
@@ -6337,6 +6337,241 @@
       "profitLoss": 4.14,
       "bankrollAfter": 422.43,
       "resolvedAt": "2026-12-06T22:02:48.488Z"
+    },
+    {
+      "betId": "nhl-401892934-prop-nicohischier-player_points-2026-12-15",
+      "date": "2026-12-15",
+      "sport": "nhl",
+      "matchup": "New York Rangers @ New Jersey Devils",
+      "pickLabel": "Nico Hischier Over 0.5",
+      "odds": -170,
+      "stakeAmount": 25.5,
+      "potentialPayout": 40.5,
+      "estimatedWinPct": 0.711,
+      "impliedWinPct": 0.63,
+      "evEdge": 0.082,
+      "tier": "strong",
+      "scores": {
+        "composite": 76
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_points",
+      "playerName": "Nico Hischier",
+      "line": 0.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "nhl-401892937-prop-masonmctavish-player_assists-2026-12-15",
+      "date": "2026-12-15",
+      "sport": "nhl",
+      "matchup": "Winnipeg Jets @ St. Louis Blues",
+      "pickLabel": "Mason McTavish Under 0.5",
+      "odds": -200,
+      "stakeAmount": 16,
+      "potentialPayout": 24,
+      "estimatedWinPct": 0.714,
+      "impliedWinPct": 0.667,
+      "evEdge": 0.047,
+      "tier": "strong",
+      "scores": {
+        "composite": 72
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_assists",
+      "playerName": "Mason McTavish",
+      "line": 0.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "nhl-401892938-prop-jonathanmarchessault-player_assists-2026-12-15",
+      "date": "2026-12-15",
+      "sport": "nhl",
+      "matchup": "Seattle Kraken @ Nashville Predators",
+      "pickLabel": "Jonathan Marchessault Under 0.5",
+      "odds": -290,
+      "stakeAmount": 12.5,
+      "potentialPayout": 16.81,
+      "estimatedWinPct": 0.771,
+      "impliedWinPct": 0.744,
+      "evEdge": 0.028,
+      "tier": "strong",
+      "scores": {
+        "composite": 71
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_assists",
+      "playerName": "Jonathan Marchessault",
+      "line": 0.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-safe-2026-12-15",
+      "date": "2026-12-15",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Nico Hischier Over 0.5 Points",
+          "odds": -170,
+          "sport": "nhl",
+          "matchup": "New York Rangers @ New Jersey Devils",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Nico Hischier",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Mason McTavish Under 0.5 Assists",
+          "odds": -200,
+          "sport": "nhl",
+          "matchup": "Winnipeg Jets @ St. Louis Blues",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Mason McTavish",
+          "line": 0.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Jonathan Marchessault Under 0.5 Assists",
+          "odds": -290,
+          "sport": "nhl",
+          "matchup": "Seattle Kraken @ Nashville Predators",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Jonathan Marchessault",
+          "line": 0.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 220,
+      "stakeAmount": 22,
+      "potentialPayout": 70.4,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-high-2026-12-15",
+      "date": "2026-12-15",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Luke Evangelista Over 0.5 Assists",
+          "odds": 140,
+          "sport": "nhl",
+          "matchup": "New York Rangers @ New Jersey Devils",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Luke Evangelista",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Steven Stamkos Over 0.5 Assists",
+          "odds": 100,
+          "sport": "nhl",
+          "matchup": "Seattle Kraken @ Nashville Predators",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Steven Stamkos",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Arseny Gritsyuk Over 0.5 Points",
+          "odds": -120,
+          "sport": "nhl",
+          "matchup": "New York Rangers @ New Jersey Devils",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Arseny Gritsyuk",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Luke Hughes Over 0.5 Points",
+          "odds": -170,
+          "sport": "nhl",
+          "matchup": "New York Rangers @ New Jersey Devils",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Luke Hughes",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Jack Hughes Over 0.5 Assists",
+          "odds": -145,
+          "sport": "nhl",
+          "matchup": "New York Rangers @ New Jersey Devils",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Jack Hughes",
+          "line": 0.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 2262,
+      "stakeAmount": 2.5,
+      "potentialPayout": 59.05,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-double-2026-12-15",
+      "date": "2026-12-15",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "New Jersey Devils ML",
+          "odds": -225,
+          "sport": "nhl",
+          "matchup": "New York Rangers @ New Jersey Devils",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings"
+        },
+        {
+          "pickLabel": "Nashville Predators ML",
+          "odds": -218,
+          "sport": "nhl",
+          "matchup": "Seattle Kraken @ Nashville Predators",
+          "date": "2026-12-16",
+          "sportsbook": "DraftKings"
+        }
+      ],
+      "combinedOdds": 111,
+      "stakeAmount": 6,
+      "potentialPayout": 12.66,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
