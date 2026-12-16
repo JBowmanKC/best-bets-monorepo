@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 422.43,
+  "currentBankroll": 378.74,
   "totalBets": 162,
-  "wins": 67,
-  "losses": 89,
+  "wins": 69,
+  "losses": 93,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2161,
-  "totalProfit": -77.57,
-  "roi": -0.0374,
+  "totalProfit": -121.26,
+  "roi": -0.0561,
   "peakBankroll": 500,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5469,
+    "strongWinRate": 0.5522,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0745,
+    "nhlRoi": -0.0809,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-15T11:39:49.141Z",
-    "totalResultsTracked": 156
+    "lastCalibrated": "2026-12-16T07:09:12.811Z",
+    "totalResultsTracked": 162
   },
   "bets": [
     {
@@ -6355,10 +6355,10 @@
         "composite": 76
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -25.5,
+      "bankrollAfter": 396.93,
+      "resolvedAt": "2026-12-16T07:09:12.555Z",
       "propType": "player_points",
       "playerName": "Nico Hischier",
       "line": 0.5,
@@ -6381,10 +6381,10 @@
         "composite": 72
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 8,
+      "bankrollAfter": 404.93,
+      "resolvedAt": "2026-12-16T07:09:12.580Z",
       "propType": "player_assists",
       "playerName": "Mason McTavish",
       "line": 0.5,
@@ -6407,10 +6407,10 @@
         "composite": 71
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 4.31,
+      "bankrollAfter": 409.24,
+      "resolvedAt": "2026-12-16T07:09:12.608Z",
       "propType": "player_assists",
       "playerName": "Jonathan Marchessault",
       "line": 0.5,
@@ -6431,7 +6431,8 @@
           "propType": "player_points",
           "playerName": "Nico Hischier",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Mason McTavish Under 0.5 Assists",
@@ -6443,7 +6444,8 @@
           "propType": "player_assists",
           "playerName": "Mason McTavish",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Jonathan Marchessault Under 0.5 Assists",
@@ -6455,17 +6457,18 @@
           "propType": "player_assists",
           "playerName": "Jonathan Marchessault",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 220,
       "stakeAmount": 22,
       "potentialPayout": 70.4,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -22,
+      "bankrollAfter": 387.24,
+      "resolvedAt": "2026-12-16T07:09:12.703Z"
     },
     {
       "betId": "parlay-high-2026-12-15",
@@ -6482,7 +6485,8 @@
           "propType": "player_assists",
           "playerName": "Luke Evangelista",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Steven Stamkos Over 0.5 Assists",
@@ -6494,7 +6498,8 @@
           "propType": "player_assists",
           "playerName": "Steven Stamkos",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Arseny Gritsyuk Over 0.5 Points",
@@ -6506,7 +6511,8 @@
           "propType": "player_points",
           "playerName": "Arseny Gritsyuk",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Luke Hughes Over 0.5 Points",
@@ -6518,7 +6524,8 @@
           "propType": "player_points",
           "playerName": "Luke Hughes",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Jack Hughes Over 0.5 Assists",
@@ -6530,17 +6537,18 @@
           "propType": "player_assists",
           "playerName": "Jack Hughes",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2262,
       "stakeAmount": 2.5,
       "potentialPayout": 59.05,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -2.5,
+      "bankrollAfter": 384.74,
+      "resolvedAt": "2026-12-16T07:09:12.808Z"
     },
     {
       "betId": "parlay-double-2026-12-15",
@@ -6553,7 +6561,8 @@
           "sport": "nhl",
           "matchup": "New York Rangers @ New Jersey Devils",
           "date": "2026-12-16",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "loss"
         },
         {
           "pickLabel": "Nashville Predators ML",
@@ -6561,17 +6570,18 @@
           "sport": "nhl",
           "matchup": "Seattle Kraken @ Nashville Predators",
           "date": "2026-12-16",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "loss"
         }
       ],
       "combinedOdds": 111,
       "stakeAmount": 6,
       "potentialPayout": 12.66,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -6,
+      "bankrollAfter": 378.74,
+      "resolvedAt": "2026-12-16T07:09:12.809Z"
     }
   ]
 }
