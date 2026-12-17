@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 727.45,
-  "totalBets": 123,
+  "totalBets": 124,
   "wins": 48,
   "losses": 73,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 5427.5,
+  "totalStaked": 5430.5,
   "totalProfit": 227.45,
   "roi": 0.0426,
   "peakBankroll": 1604.13,
@@ -4932,6 +4932,81 @@
       "profitLoss": -4.5,
       "bankrollAfter": 727.45,
       "resolvedAt": "2026-12-11T07:11:14.519Z"
+    },
+    {
+      "betId": "parlay-high-2026-12-17",
+      "date": "2026-12-17",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Keaton Mitchell Under 6.5 Rushing Yards",
+          "odds": -116,
+          "sport": "nfl",
+          "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Keaton Mitchell",
+          "line": 6.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Charlie Kolar Over 7.5 Receiving Yards",
+          "odds": -107,
+          "sport": "nfl",
+          "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Charlie Kolar",
+          "line": 7.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Omarion Hampton Under 53.5 Rushing Yards",
+          "odds": -110,
+          "sport": "nfl",
+          "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Omarion Hampton",
+          "line": 53.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Christian McCaffrey Over 62.5 Rushing Yards",
+          "odds": -112,
+          "sport": "nfl",
+          "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Christian McCaffrey",
+          "line": 62.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Mike Evans Under 54.5 Receiving Yards",
+          "odds": -112,
+          "sport": "nfl",
+          "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Mike Evans",
+          "line": 54.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 2364,
+      "stakeAmount": 3,
+      "potentialPayout": 73.92,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
