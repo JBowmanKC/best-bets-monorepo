@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 378.74,
-  "totalBets": 162,
+  "totalBets": 168,
   "wins": 69,
   "losses": 93,
   "pushes": 0,
   "voids": 0,
-  "totalStaked": 2161,
+  "totalStaked": 2237.5,
   "totalProfit": -121.26,
   "roi": -0.0561,
   "peakBankroll": 500,
@@ -6582,6 +6582,233 @@
       "profitLoss": -6,
       "bankrollAfter": 378.74,
       "resolvedAt": "2026-12-16T07:09:12.809Z"
+    },
+    {
+      "betId": "nhl-401892956-prop-moritzseider-player_shots_on_goal-2026-12-18",
+      "date": "2026-12-18",
+      "sport": "nhl",
+      "matchup": "Detroit Red Wings @ Philadelphia Flyers",
+      "pickLabel": "Moritz Seider Over 1.5",
+      "odds": -135,
+      "stakeAmount": 18.5,
+      "potentialPayout": 32.2,
+      "estimatedWinPct": 0.649,
+      "impliedWinPct": 0.574,
+      "evEdge": 0.075,
+      "tier": "strong",
+      "scores": {
+        "composite": 73
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_shots_on_goal",
+      "playerName": "Moritz Seider",
+      "line": 1.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "nhl-401891810-prop-jakesanderson-player_assists-2026-12-18",
+      "date": "2026-12-18",
+      "sport": "nhl",
+      "matchup": "Chicago Blackhawks @ Ottawa Senators",
+      "pickLabel": "Jake Sanderson Under 0.5",
+      "odds": -135,
+      "stakeAmount": 14,
+      "potentialPayout": 24.37,
+      "estimatedWinPct": 0.63,
+      "impliedWinPct": 0.574,
+      "evEdge": 0.056,
+      "tier": "strong",
+      "scores": {
+        "composite": 77
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_assists",
+      "playerName": "Jake Sanderson",
+      "line": 0.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "nhl-401892955-prop-tyekartye-player_shots_on_goal-2026-12-18",
+      "date": "2026-12-18",
+      "sport": "nhl",
+      "matchup": "Nashville Predators @ New York Rangers",
+      "pickLabel": "Tye Kartye Over 1.5",
+      "odds": -140,
+      "stakeAmount": 14,
+      "potentialPayout": 24,
+      "estimatedWinPct": 0.638,
+      "impliedWinPct": 0.583,
+      "evEdge": 0.055,
+      "tier": "strong",
+      "scores": {
+        "composite": 69
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_shots_on_goal",
+      "playerName": "Tye Kartye",
+      "line": 1.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "parlay-safe-2026-12-18",
+      "date": "2026-12-18",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Ridly Greig Under 1.5 Shots on Goal",
+          "odds": 130,
+          "sport": "nhl",
+          "matchup": "Chicago Blackhawks @ Ottawa Senators",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Ridly Greig",
+          "line": 1.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Trevor Zegras Under 0.5 Assists",
+          "odds": -220,
+          "sport": "nhl",
+          "matchup": "Detroit Red Wings @ Philadelphia Flyers",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Trevor Zegras",
+          "line": 0.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 235,
+      "stakeAmount": 17.5,
+      "potentialPayout": 58.63,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-high-2026-12-18",
+      "date": "2026-12-18",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Mavrik Bourque Over 0.5 Points",
+          "odds": 125,
+          "sport": "nhl",
+          "matchup": "Nashville Predators @ New York Rangers",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Mavrik Bourque",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Ridly Greig Under 1.5 Shots on Goal",
+          "odds": 130,
+          "sport": "nhl",
+          "matchup": "Chicago Blackhawks @ Ottawa Senators",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Ridly Greig",
+          "line": 1.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Trevor Zegras Under 0.5 Assists",
+          "odds": -220,
+          "sport": "nhl",
+          "matchup": "Detroit Red Wings @ Philadelphia Flyers",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Trevor Zegras",
+          "line": 0.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Travis Sanheim Under 0.5 Points",
+          "odds": -205,
+          "sport": "nhl",
+          "matchup": "Detroit Red Wings @ Philadelphia Flyers",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Travis Sanheim",
+          "line": 0.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Andre Burakovsky Under 0.5 Assists",
+          "odds": -245,
+          "sport": "nhl",
+          "matchup": "Chicago Blackhawks @ Ottawa Senators",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Andre Burakovsky",
+          "line": 0.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 1477,
+      "stakeAmount": 3,
+      "potentialPayout": 47.31,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-double-2026-12-18",
+      "date": "2026-12-18",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Ottawa Senators ML",
+          "odds": -355,
+          "sport": "nhl",
+          "matchup": "Chicago Blackhawks @ Ottawa Senators",
+          "date": "2026-12-18",
+          "sportsbook": "DraftKings"
+        },
+        {
+          "pickLabel": "Trevor Zegras Under 0.5 Assists",
+          "odds": -220,
+          "sport": "nhl",
+          "matchup": "Detroit Red Wings @ Philadelphia Flyers",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Trevor Zegras",
+          "line": 0.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 86,
+      "stakeAmount": 9.5,
+      "potentialPayout": 17.67,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
