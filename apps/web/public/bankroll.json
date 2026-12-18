@@ -1,14 +1,14 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 727.45,
+  "currentBankroll": 724.45,
   "totalBets": 124,
   "wins": 48,
-  "losses": 73,
+  "losses": 74,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5430.5,
-  "totalProfit": 227.45,
-  "roi": 0.0426,
+  "totalProfit": 224.45,
+  "roi": 0.042,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
@@ -21,8 +21,8 @@
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-17T19:08:58.280Z",
-    "totalResultsTracked": 123
+    "lastCalibrated": "2026-12-18T19:03:59.398Z",
+    "totalResultsTracked": 124
   },
   "bets": [
     {
@@ -4948,7 +4948,8 @@
           "propType": "player_rush_yards",
           "playerName": "Keaton Mitchell",
           "line": 6.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Charlie Kolar Over 7.5 Receiving Yards",
@@ -4960,7 +4961,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Charlie Kolar",
           "line": 7.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Omarion Hampton Under 53.5 Rushing Yards",
@@ -4972,7 +4974,8 @@
           "propType": "player_rush_yards",
           "playerName": "Omarion Hampton",
           "line": 53.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Christian McCaffrey Over 62.5 Rushing Yards",
@@ -4984,7 +4987,8 @@
           "propType": "player_rush_yards",
           "playerName": "Christian McCaffrey",
           "line": 62.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Mike Evans Under 54.5 Receiving Yards",
@@ -4996,17 +5000,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Mike Evans",
           "line": 54.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2364,
       "stakeAmount": 3,
       "potentialPayout": 73.92,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -3,
+      "bankrollAfter": 724.45,
+      "resolvedAt": "2026-12-18T19:03:59.396Z"
     }
   ]
 }
