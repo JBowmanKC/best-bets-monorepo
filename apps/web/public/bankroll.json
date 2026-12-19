@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 724.45,
-  "totalBets": 124,
+  "totalBets": 129,
   "wins": 48,
   "losses": 74,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 5430.5,
+  "totalStaked": 5575.5,
   "totalProfit": 224.45,
   "roi": 0.042,
   "peakBankroll": 1604.13,
@@ -5012,6 +5012,211 @@
       "profitLoss": -3,
       "bankrollAfter": 724.45,
       "resolvedAt": "2026-12-18T19:03:59.396Z"
+    },
+    {
+      "betId": "nfl-401873126-prop-kylemonangai-player_receiving_yards-2026-12-19",
+      "date": "2026-12-19",
+      "sport": "nfl",
+      "matchup": "Chicago Bears @ Buffalo Bills",
+      "pickLabel": "Kyle Monangai Over 6.5",
+      "odds": -117,
+      "stakeAmount": 45,
+      "potentialPayout": 83.46,
+      "estimatedWinPct": 0.644,
+      "impliedWinPct": 0.539,
+      "evEdge": 0.105,
+      "tier": "elite",
+      "scores": {
+        "composite": 80
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_receiving_yards",
+      "playerName": "Kyle Monangai",
+      "line": 6.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "nfl-401873125-prop-zachcharbonnet-player_receiving_yards-2026-12-19",
+      "date": "2026-12-19",
+      "sport": "nfl",
+      "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+      "pickLabel": "Zach Charbonnet Over 11.5",
+      "odds": -116,
+      "stakeAmount": 39.5,
+      "potentialPayout": 73.55,
+      "estimatedWinPct": 0.631,
+      "impliedWinPct": 0.537,
+      "evEdge": 0.094,
+      "tier": "strong",
+      "scores": {
+        "composite": 76
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_receiving_yards",
+      "playerName": "Zach Charbonnet",
+      "line": 11.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "parlay-safe-2026-12-19",
+      "date": "2026-12-19",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Luther Burden III Under 63.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Chicago Bears @ Buffalo Bills",
+          "date": "2026-12-20",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Luther Burden III",
+          "line": 63.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Emanuel Wilson Over 38.5 Rushing Yards",
+          "odds": -109,
+          "sport": "nfl",
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Emanuel Wilson",
+          "line": 38.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 260,
+      "stakeAmount": 35.5,
+      "potentialPayout": 127.8,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-high-2026-12-19",
+      "date": "2026-12-19",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Emanuel Wilson Over 38.5 Rushing Yards",
+          "odds": -109,
+          "sport": "nfl",
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Emanuel Wilson",
+          "line": 38.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Elijah Moore Under 10.5 Receiving Yards",
+          "odds": -107,
+          "sport": "nfl",
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Elijah Moore",
+          "line": 10.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Sam Darnold Over 5.5 Rushing Yards",
+          "odds": -106,
+          "sport": "nfl",
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Sam Darnold",
+          "line": 5.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Jaxon Smith-Njigba Over 103.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Jaxon Smith-Njigba",
+          "line": 103.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Luther Burden III Under 63.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Chicago Bears @ Buffalo Bills",
+          "date": "2026-12-20",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Luther Burden III",
+          "line": 63.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 2440,
+      "stakeAmount": 4.5,
+      "potentialPayout": 114.3,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-double-2026-12-19",
+      "date": "2026-12-19",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Luther Burden III Under 63.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Chicago Bears @ Buffalo Bills",
+          "date": "2026-12-20",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Luther Burden III",
+          "line": 63.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Jaxon Smith-Njigba Over 103.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "date": "2026-12-19",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Jaxon Smith-Njigba",
+          "line": 103.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 252,
+      "stakeAmount": 20.5,
+      "potentialPayout": 72.16,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
