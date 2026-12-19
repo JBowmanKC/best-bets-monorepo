@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 378.74,
+  "currentBankroll": 464.75,
   "totalBets": 173,
-  "wins": 69,
-  "losses": 93,
+  "wins": 73,
+  "losses": 95,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2297,
-  "totalProfit": -121.26,
-  "roi": -0.0561,
+  "totalProfit": -35.25,
+  "roi": -0.0158,
   "peakBankroll": 500,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5522,
+    "strongWinRate": 0.5571,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0809,
+    "nhlRoi": -0.0716,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-18T19:14:04.393Z",
-    "totalResultsTracked": 162
+    "lastCalibrated": "2026-12-19T18:46:19.571Z",
+    "totalResultsTracked": 168
   },
   "bets": [
     {
@@ -6600,10 +6600,10 @@
         "composite": 73
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 13.7,
+      "bankrollAfter": 392.44,
+      "resolvedAt": "2026-12-19T18:46:18.890Z",
       "propType": "player_shots_on_goal",
       "playerName": "Moritz Seider",
       "line": 1.5,
@@ -6626,10 +6626,10 @@
         "composite": 77
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 10.37,
+      "bankrollAfter": 402.81,
+      "resolvedAt": "2026-12-19T18:46:18.934Z",
       "propType": "player_assists",
       "playerName": "Jake Sanderson",
       "line": 0.5,
@@ -6652,10 +6652,10 @@
         "composite": 69
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -14,
+      "bankrollAfter": 388.81,
+      "resolvedAt": "2026-12-19T18:46:18.980Z",
       "propType": "player_shots_on_goal",
       "playerName": "Tye Kartye",
       "line": 1.5,
@@ -6676,7 +6676,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Ridly Greig",
           "line": 1.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Trevor Zegras Under 0.5 Assists",
@@ -6688,17 +6689,18 @@
           "propType": "player_assists",
           "playerName": "Trevor Zegras",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 235,
       "stakeAmount": 17.5,
       "potentialPayout": 58.63,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 41.13,
+      "bankrollAfter": 429.94,
+      "resolvedAt": "2026-12-19T18:46:19.130Z"
     },
     {
       "betId": "parlay-high-2026-12-18",
@@ -6715,7 +6717,8 @@
           "propType": "player_points",
           "playerName": "Mavrik Bourque",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Ridly Greig Under 1.5 Shots on Goal",
@@ -6727,7 +6730,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Ridly Greig",
           "line": 1.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Trevor Zegras Under 0.5 Assists",
@@ -6739,7 +6743,8 @@
           "propType": "player_assists",
           "playerName": "Trevor Zegras",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Travis Sanheim Under 0.5 Points",
@@ -6751,7 +6756,8 @@
           "propType": "player_points",
           "playerName": "Travis Sanheim",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Andre Burakovsky Under 0.5 Assists",
@@ -6763,17 +6769,18 @@
           "propType": "player_assists",
           "playerName": "Andre Burakovsky",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 1477,
       "stakeAmount": 3,
       "potentialPayout": 47.31,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 44.31,
+      "bankrollAfter": 474.25,
+      "resolvedAt": "2026-12-19T18:46:19.396Z"
     },
     {
       "betId": "parlay-double-2026-12-18",
@@ -6786,7 +6793,8 @@
           "sport": "nhl",
           "matchup": "Chicago Blackhawks @ Ottawa Senators",
           "date": "2026-12-18",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "loss"
         },
         {
           "pickLabel": "Trevor Zegras Under 0.5 Assists",
@@ -6798,17 +6806,18 @@
           "propType": "player_assists",
           "playerName": "Trevor Zegras",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 86,
       "stakeAmount": 9.5,
       "potentialPayout": 17.67,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -9.5,
+      "bankrollAfter": 464.75,
+      "resolvedAt": "2026-12-19T18:46:19.442Z"
     },
     {
       "betId": "nhl-401892962-prop-joelfarabee-player_shots_on_goal-2026-12-19",
