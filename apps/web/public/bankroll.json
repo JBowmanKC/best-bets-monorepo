@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 724.45,
+  "currentBankroll": 662.91,
   "totalBets": 129,
-  "wins": 48,
-  "losses": 74,
+  "wins": 49,
+  "losses": 78,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5575.5,
-  "totalProfit": 224.45,
-  "roi": 0.042,
+  "totalProfit": 162.91,
+  "roi": 0.0297,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
-    "eliteWinRate": 0.6389,
-    "strongWinRate": 0.525,
+    "eliteWinRate": 0.6486,
+    "strongWinRate": 0.5122,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.0821,
+    "nflRoi": 0.0803,
     "nhlRoi": null,
     "ncaafRoi": null,
-    "wpScoreMultiplier": 0.9,
+    "wpScoreMultiplier": 1,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-19T18:37:34.949Z",
-    "totalResultsTracked": 124
+    "lastCalibrated": "2026-12-20T18:39:29.041Z",
+    "totalResultsTracked": 129
   },
   "bets": [
     {
@@ -5030,10 +5030,10 @@
         "composite": 80
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 38.46,
+      "bankrollAfter": 762.91,
+      "resolvedAt": "2026-12-20T18:39:28.662Z",
       "propType": "player_receiving_yards",
       "playerName": "Kyle Monangai",
       "line": 6.5,
@@ -5056,10 +5056,10 @@
         "composite": 76
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -39.5,
+      "bankrollAfter": 723.41,
+      "resolvedAt": "2026-12-20T18:39:28.695Z",
       "propType": "player_receiving_yards",
       "playerName": "Zach Charbonnet",
       "line": 11.5,
@@ -5080,7 +5080,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Luther Burden III",
           "line": 63.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Emanuel Wilson Over 38.5 Rushing Yards",
@@ -5092,17 +5093,18 @@
           "propType": "player_rush_yards",
           "playerName": "Emanuel Wilson",
           "line": 38.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 260,
       "stakeAmount": 35.5,
       "potentialPayout": 127.8,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -35.5,
+      "bankrollAfter": 687.91,
+      "resolvedAt": "2026-12-20T18:39:28.813Z"
     },
     {
       "betId": "parlay-high-2026-12-19",
@@ -5119,7 +5121,8 @@
           "propType": "player_rush_yards",
           "playerName": "Emanuel Wilson",
           "line": 38.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Elijah Moore Under 10.5 Receiving Yards",
@@ -5131,7 +5134,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Elijah Moore",
           "line": 10.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Sam Darnold Over 5.5 Rushing Yards",
@@ -5143,7 +5147,8 @@
           "propType": "player_rush_yards",
           "playerName": "Sam Darnold",
           "line": 5.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Jaxon Smith-Njigba Over 103.5 Receiving Yards",
@@ -5155,7 +5160,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Jaxon Smith-Njigba",
           "line": 103.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Luther Burden III Under 63.5 Receiving Yards",
@@ -5167,17 +5173,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Luther Burden III",
           "line": 63.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2440,
       "stakeAmount": 4.5,
       "potentialPayout": 114.3,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -4.5,
+      "bankrollAfter": 683.41,
+      "resolvedAt": "2026-12-20T18:39:28.974Z"
     },
     {
       "betId": "parlay-double-2026-12-19",
@@ -5194,7 +5201,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Luther Burden III",
           "line": 63.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Jaxon Smith-Njigba Over 103.5 Receiving Yards",
@@ -5206,17 +5214,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Jaxon Smith-Njigba",
           "line": 103.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         }
       ],
       "combinedOdds": 252,
       "stakeAmount": 20.5,
       "potentialPayout": 72.16,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -20.5,
+      "bankrollAfter": 662.91,
+      "resolvedAt": "2026-12-20T18:39:29.040Z"
     }
   ]
 }
