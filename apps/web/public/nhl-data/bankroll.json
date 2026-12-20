@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 464.75,
+  "currentBankroll": 512.49,
   "totalBets": 173,
-  "wins": 73,
-  "losses": 95,
+  "wins": 76,
+  "losses": 97,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2297,
-  "totalProfit": -35.25,
-  "roi": -0.0158,
-  "peakBankroll": 500,
+  "totalProfit": 12.49,
+  "roi": 0.0054,
+  "peakBankroll": 512.49,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5571,
+    "strongWinRate": 0.5556,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0716,
+    "nhlRoi": -0.0797,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
-    "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-19T18:46:19.571Z",
-    "totalResultsTracked": 168
+    "evScoreMultiplier": 1,
+    "lastCalibrated": "2026-12-20T18:47:56.087Z",
+    "totalResultsTracked": 173
   },
   "bets": [
     {
@@ -6836,10 +6836,10 @@
         "composite": 74
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -22.5,
+      "bankrollAfter": 442.25,
+      "resolvedAt": "2026-12-20T18:47:55.625Z",
       "propType": "player_shots_on_goal",
       "playerName": "Joel Farabee",
       "line": 1.5,
@@ -6862,10 +6862,10 @@
         "composite": 70
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 7.86,
+      "bankrollAfter": 450.11,
+      "resolvedAt": "2026-12-20T18:47:55.689Z",
       "propType": "player_assists",
       "playerName": "Auston Matthews",
       "line": 0.5,
@@ -6886,7 +6886,8 @@
           "propType": "player_points",
           "playerName": "Morgan Frost",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Mattias Ekholm Over 1.5 Shots on Goal",
@@ -6898,7 +6899,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Mattias Ekholm",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Kirill Marchenko Under 0.5 Assists",
@@ -6910,17 +6912,18 @@
           "propType": "player_assists",
           "playerName": "Kirill Marchenko",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 458,
       "stakeAmount": 11,
       "potentialPayout": 61.38,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 50.38,
+      "bankrollAfter": 500.49,
+      "resolvedAt": "2026-12-20T18:47:55.849Z"
     },
     {
       "betId": "parlay-high-2026-12-19",
@@ -6937,7 +6940,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Mattias Ekholm",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Anton Lundell Over 1.5 Shots on Goal",
@@ -6949,7 +6953,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Anton Lundell",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Logan Cooley Over 1.5 Shots on Goal",
@@ -6961,7 +6966,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Logan Cooley",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "void"
         },
         {
           "pickLabel": "Toronto Maple Leafs ML",
@@ -6969,7 +6975,8 @@
           "sport": "nhl",
           "matchup": "Tampa Bay Lightning @ Toronto Maple Leafs",
           "date": "2026-12-20",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "loss"
         },
         {
           "pickLabel": "Morgan Frost Under 0.5 Points",
@@ -6981,17 +6988,18 @@
           "propType": "player_points",
           "playerName": "Morgan Frost",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 1797,
       "stakeAmount": 2.5,
       "potentialPayout": 47.43,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -2.5,
+      "bankrollAfter": 497.99,
+      "resolvedAt": "2026-12-20T18:47:55.994Z"
     },
     {
       "betId": "parlay-double-2026-12-19",
@@ -7008,7 +7016,8 @@
           "propType": "player_assists",
           "playerName": "Sam O'Reilly",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Morgan Frost Under 0.5 Points",
@@ -7020,17 +7029,18 @@
           "propType": "player_points",
           "playerName": "Morgan Frost",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 116,
       "stakeAmount": 12.5,
       "potentialPayout": 27,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 14.5,
+      "bankrollAfter": 512.49,
+      "resolvedAt": "2026-12-20T18:47:56.086Z"
     }
   ]
 }
