@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 662.91,
+  "currentBankroll": 710.79,
   "totalBets": 135,
-  "wins": 49,
-  "losses": 78,
+  "wins": 52,
+  "losses": 81,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5708,
-  "totalProfit": 162.91,
-  "roi": 0.0297,
+  "totalProfit": 210.79,
+  "roi": 0.0375,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
-    "eliteWinRate": 0.6486,
-    "strongWinRate": 0.5122,
+    "eliteWinRate": 0.6579,
+    "strongWinRate": 0.5349,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.0803,
+    "nflRoi": 0.097,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 1,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-20T18:39:29.041Z",
-    "totalResultsTracked": 129
+    "lastCalibrated": "2026-12-21T22:08:37.079Z",
+    "totalResultsTracked": 135
   },
   "bets": [
     {
@@ -5244,10 +5244,10 @@
         "composite": 80
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 30.6,
+      "bankrollAfter": 693.51,
+      "resolvedAt": "2026-12-21T22:08:36.662Z",
       "propType": "player_receiving_yards",
       "playerName": "RJ Harvey",
       "line": 26.5,
@@ -5270,10 +5270,10 @@
         "composite": 79
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 32.71,
+      "bankrollAfter": 726.22,
+      "resolvedAt": "2026-12-21T22:08:36.700Z",
       "propType": "player_rush_yards",
       "playerName": "Jacob Saylors",
       "line": 3.5,
@@ -5296,10 +5296,10 @@
         "composite": 69
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 22.07,
+      "bankrollAfter": 748.29,
+      "resolvedAt": "2026-12-21T22:08:36.745Z",
       "propType": "player_receiving_yards",
       "playerName": "Mason Taylor",
       "line": 22.5,
@@ -5320,7 +5320,8 @@
           "propType": "player_receiving_yards",
           "playerName": "T.J. Hockenson",
           "line": 43.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Bo Nix Under 8.5 Rushing Yards",
@@ -5332,17 +5333,18 @@
           "propType": "player_rush_yards",
           "playerName": "Bo Nix",
           "line": 8.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 263,
       "stakeAmount": 23,
       "potentialPayout": 83.49,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -23,
+      "bankrollAfter": 725.29,
+      "resolvedAt": "2026-12-21T22:08:36.835Z"
     },
     {
       "betId": "parlay-high-2026-12-20",
@@ -5359,7 +5361,8 @@
           "propType": "player_receiving_yards",
           "playerName": "T.J. Hockenson",
           "line": 43.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Jared Goff Over 243.5 Passing Yards",
@@ -5371,7 +5374,8 @@
           "propType": "player_pass_yards",
           "playerName": "Jared Goff",
           "line": 243.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Simi Fehoko Under 20.5 Receiving Yards",
@@ -5383,7 +5387,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Simi Fehoko",
           "line": 20.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Courtland Sutton Under 22.5 Receiving Yards",
@@ -5395,7 +5400,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Courtland Sutton",
           "line": 22.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Justin Jefferson Under 92.5 Receiving Yards",
@@ -5407,17 +5413,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Justin Jefferson",
           "line": 92.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 2310,
       "stakeAmount": 3.5,
       "potentialPayout": 84.35,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -3.5,
+      "bankrollAfter": 721.79,
+      "resolvedAt": "2026-12-21T22:08:36.995Z"
     },
     {
       "betId": "parlay-double-2026-12-20",
@@ -5434,7 +5441,8 @@
           "propType": "player_rush_yards",
           "playerName": "Bo Nix",
           "line": 8.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Simi Fehoko Under 20.5 Receiving Yards",
@@ -5446,17 +5454,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Simi Fehoko",
           "line": 20.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 261,
       "stakeAmount": 11,
       "potentialPayout": 39.71,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -11,
+      "bankrollAfter": 710.79,
+      "resolvedAt": "2026-12-21T22:08:37.078Z"
     }
   ]
 }
