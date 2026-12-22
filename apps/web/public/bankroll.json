@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 710.79,
+  "currentBankroll": 660.79,
   "totalBets": 137,
   "wins": 52,
-  "losses": 81,
+  "losses": 83,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5758,
-  "totalProfit": 210.79,
-  "roi": 0.0375,
+  "totalProfit": 160.79,
+  "roi": 0.0283,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
     "eliteWinRate": 0.6579,
-    "strongWinRate": 0.5349,
+    "strongWinRate": 0.5227,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.097,
+    "nflRoi": 0.0865,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 1,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-21T22:08:37.079Z",
-    "totalResultsTracked": 135
+    "lastCalibrated": "2026-12-22T20:28:03.422Z",
+    "totalResultsTracked": 137
   },
   "bets": [
     {
@@ -5484,10 +5484,10 @@
         "composite": 78
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -45,
+      "bankrollAfter": 665.79,
+      "resolvedAt": "2026-12-22T20:28:03.205Z",
       "propType": "player_receiving_yards",
       "playerName": "Noah Gray",
       "line": 11.5,
@@ -5508,7 +5508,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Hunter Henry",
           "line": 26.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Romeo Doubs Over 26.5 Receiving Yards",
@@ -5520,7 +5521,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Romeo Doubs",
           "line": 26.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Patrick Mahomes Over 5.5 Rushing Yards",
@@ -5532,7 +5534,8 @@
           "propType": "player_rush_yards",
           "playerName": "Patrick Mahomes",
           "line": 5.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Travis Kelce Over 43.5 Receiving Yards",
@@ -5544,7 +5547,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Travis Kelce",
           "line": 43.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Emmett Johnson Over 14.5 Receiving Yards",
@@ -5556,17 +5560,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Emmett Johnson",
           "line": 14.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2374,
       "stakeAmount": 5,
       "potentialPayout": 123.7,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -5,
+      "bankrollAfter": 660.79,
+      "resolvedAt": "2026-12-22T20:28:03.422Z"
     }
   ]
 }
