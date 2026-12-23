@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 512.49,
+  "currentBankroll": 451.78,
   "totalBets": 179,
-  "wins": 76,
-  "losses": 97,
+  "wins": 77,
+  "losses": 102,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2399,
-  "totalProfit": 12.49,
-  "roi": 0.0054,
+  "totalProfit": -48.22,
+  "roi": -0.0201,
   "peakBankroll": 512.49,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5556,
+    "strongWinRate": 0.5467,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0797,
+    "nhlRoi": -0.0937,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
-    "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-22T20:31:03.395Z",
-    "totalResultsTracked": 173
+    "evScoreMultiplier": 0.92,
+    "lastCalibrated": "2026-12-23T20:09:16.258Z",
+    "totalResultsTracked": 179
   },
   "bets": [
     {
@@ -7059,10 +7059,10 @@
         "composite": 69
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -21.5,
+      "bankrollAfter": 490.99,
+      "resolvedAt": "2026-12-23T20:09:15.631Z",
       "propType": "player_points",
       "playerName": "Arseny Gritsyuk",
       "line": 0.5,
@@ -7085,10 +7085,10 @@
         "composite": 75
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 15.29,
+      "bankrollAfter": 506.28,
+      "resolvedAt": "2026-12-23T20:09:15.724Z",
       "propType": "player_shots_on_goal",
       "playerName": "Brock Faber",
       "line": 1.5,
@@ -7111,10 +7111,10 @@
         "composite": 71
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -21.5,
+      "bankrollAfter": 484.78,
+      "resolvedAt": "2026-12-23T20:09:15.840Z",
       "propType": "player_points",
       "playerName": "Morgan Frost",
       "line": 0.5,
@@ -7135,7 +7135,8 @@
           "propType": "player_assists",
           "playerName": "Joel Eriksson Ek",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Thomas Harley Over 1.5 Shots on Goal",
@@ -7147,7 +7148,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Thomas Harley",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Jesper Bratt Under 0.5 Points",
@@ -7159,17 +7161,18 @@
           "propType": "player_points",
           "playerName": "Jesper Bratt",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 416,
       "stakeAmount": 14,
       "potentialPayout": 72.24,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -14,
+      "bankrollAfter": 470.78,
+      "resolvedAt": "2026-12-23T20:09:15.991Z"
     },
     {
       "betId": "parlay-high-2026-12-22",
@@ -7186,7 +7189,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Ryan Hartman",
           "line": 2.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Seattle Kraken ML",
@@ -7194,7 +7198,8 @@
           "sport": "nhl",
           "matchup": "San Jose Sharks @ Seattle Kraken",
           "date": "2026-12-23",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "loss"
         },
         {
           "pickLabel": "Timo Meier Over 0.5 Points",
@@ -7206,7 +7211,8 @@
           "propType": "player_points",
           "playerName": "Timo Meier",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Joel Eriksson Ek Under 0.5 Assists",
@@ -7218,7 +7224,8 @@
           "propType": "player_assists",
           "playerName": "Joel Eriksson Ek",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Thomas Harley Over 1.5 Shots on Goal",
@@ -7230,17 +7237,18 @@
           "propType": "player_shots_on_goal",
           "playerName": "Thomas Harley",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 2006,
       "stakeAmount": 4,
       "potentialPayout": 84.24,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -4,
+      "bankrollAfter": 466.78,
+      "resolvedAt": "2026-12-23T20:09:16.203Z"
     },
     {
       "betId": "parlay-double-2026-12-22",
@@ -7257,7 +7265,8 @@
           "propType": "player_assists",
           "playerName": "Joel Eriksson Ek",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Thomas Harley Over 1.5 Shots on Goal",
@@ -7269,17 +7278,18 @@
           "propType": "player_shots_on_goal",
           "playerName": "Thomas Harley",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 164,
       "stakeAmount": 15,
       "potentialPayout": 39.6,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -15,
+      "bankrollAfter": 451.78,
+      "resolvedAt": "2026-12-23T20:09:16.257Z"
     }
   ]
 }
