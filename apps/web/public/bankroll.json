@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 660.79,
-  "totalBets": 137,
+  "totalBets": 139,
   "wins": 52,
   "losses": 83,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 5758,
+  "totalStaked": 5815,
   "totalProfit": 160.79,
   "roi": 0.0283,
   "peakBankroll": 1604.13,
@@ -5572,6 +5572,107 @@
       "profitLoss": -5,
       "bankrollAfter": 660.79,
       "resolvedAt": "2026-12-22T20:28:03.422Z"
+    },
+    {
+      "betId": "nfl-401873140-prop-tankbigsby-player_receiving_yards-2026-12-24",
+      "date": "2026-12-24",
+      "sport": "nfl",
+      "matchup": "Houston Texans @ Philadelphia Eagles",
+      "pickLabel": "Tank Bigsby Under 9.5",
+      "odds": -105,
+      "stakeAmount": 53,
+      "potentialPayout": 103.48,
+      "estimatedWinPct": 0.645,
+      "impliedWinPct": 0.512,
+      "evEdge": 0.133,
+      "tier": "elite",
+      "scores": {
+        "composite": 81
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_receiving_yards",
+      "playerName": "Tank Bigsby",
+      "line": 9.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-high-2026-12-24",
+      "date": "2026-12-24",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "C.J. Stroud Over 216.5 Passing Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Philadelphia Eagles",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_pass_yards",
+          "playerName": "C.J. Stroud",
+          "line": 216.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Marvin Harrison Jr. Over 28.5 Receiving Yards",
+          "odds": -115,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Philadelphia Eagles",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Marvin Harrison Jr.",
+          "line": 28.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Elijah Moore Under 7.5 Receiving Yards",
+          "odds": -105,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Philadelphia Eagles",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Elijah Moore",
+          "line": 7.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Dalton Schultz Over 21.5 Receiving Yards",
+          "odds": -110,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Philadelphia Eagles",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Dalton Schultz",
+          "line": 21.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Woody Marks Over 10.5 Receiving Yards",
+          "odds": -117,
+          "sport": "nfl",
+          "matchup": "Houston Texans @ Philadelphia Eagles",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Woody Marks",
+          "line": 10.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 2336,
+      "stakeAmount": 4,
+      "potentialPayout": 97.44,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
