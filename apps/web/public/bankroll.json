@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 660.79,
+  "currentBankroll": 707.27,
   "totalBets": 139,
-  "wins": 52,
-  "losses": 83,
+  "wins": 53,
+  "losses": 84,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5815,
-  "totalProfit": 160.79,
-  "roi": 0.0283,
+  "totalProfit": 207.27,
+  "roi": 0.0362,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
-    "eliteWinRate": 0.6579,
+    "eliteWinRate": 0.6667,
     "strongWinRate": 0.5227,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.0865,
+    "nflRoi": 0.0961,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 1,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-24T20:02:43.518Z",
-    "totalResultsTracked": 137
+    "lastCalibrated": "2026-12-25T19:57:17.055Z",
+    "totalResultsTracked": 139
   },
   "bets": [
     {
@@ -5590,10 +5590,10 @@
         "composite": 81
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 50.48,
+      "bankrollAfter": 711.27,
+      "resolvedAt": "2026-12-25T19:57:16.826Z",
       "propType": "player_receiving_yards",
       "playerName": "Tank Bigsby",
       "line": 9.5,
@@ -5614,7 +5614,8 @@
           "propType": "player_pass_yards",
           "playerName": "C.J. Stroud",
           "line": 216.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Marvin Harrison Jr. Over 28.5 Receiving Yards",
@@ -5626,7 +5627,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Marvin Harrison Jr.",
           "line": 28.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Elijah Moore Under 7.5 Receiving Yards",
@@ -5638,7 +5640,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Elijah Moore",
           "line": 7.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Dalton Schultz Over 21.5 Receiving Yards",
@@ -5650,7 +5653,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Dalton Schultz",
           "line": 21.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Woody Marks Over 10.5 Receiving Yards",
@@ -5662,17 +5666,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Woody Marks",
           "line": 10.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 2336,
       "stakeAmount": 4,
       "potentialPayout": 97.44,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -4,
+      "bankrollAfter": 707.27,
+      "resolvedAt": "2026-12-25T19:57:17.054Z"
     }
   ]
 }
