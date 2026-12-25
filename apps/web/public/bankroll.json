@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 707.27,
-  "totalBets": 139,
+  "totalBets": 143,
   "wins": 53,
   "losses": 84,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 5815,
+  "totalStaked": 5956.5,
   "totalProfit": 207.27,
   "roi": 0.0362,
   "peakBankroll": 1604.13,
@@ -5678,6 +5678,172 @@
       "profitLoss": -4,
       "bankrollAfter": 707.27,
       "resolvedAt": "2026-12-25T19:57:17.054Z"
+    },
+    {
+      "betId": "nfl-401873143-prop-emanuelwilson-player_rush_yards-2026-12-25",
+      "date": "2026-12-25",
+      "sport": "nfl",
+      "matchup": "Los Angeles Rams @ Seattle Seahawks",
+      "pickLabel": "Emanuel Wilson Over 46.5",
+      "odds": -112,
+      "stakeAmount": 40.5,
+      "potentialPayout": 76.66,
+      "estimatedWinPct": 0.624,
+      "impliedWinPct": 0.528,
+      "evEdge": 0.096,
+      "tier": "strong",
+      "scores": {
+        "composite": 76
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_rush_yards",
+      "playerName": "Emanuel Wilson",
+      "line": 46.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "nfl-401873142-prop-bonix-player_rush_yards-2026-12-25",
+      "date": "2026-12-25",
+      "sport": "nfl",
+      "matchup": "Buffalo Bills @ Denver Broncos",
+      "pickLabel": "Bo Nix Under 8.5",
+      "odds": -111,
+      "stakeAmount": 53,
+      "potentialPayout": 100.75,
+      "estimatedWinPct": 0.62,
+      "impliedWinPct": 0.526,
+      "evEdge": 0.094,
+      "tier": "strong",
+      "scores": {
+        "composite": 76
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_rush_yards",
+      "playerName": "Bo Nix",
+      "line": 8.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-safe-2026-12-25",
+      "date": "2026-12-25",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "RJ Harvey Over 34.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Buffalo Bills @ Denver Broncos",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "RJ Harvey",
+          "line": 34.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Kyren Williams Over 20.5 Rushing Yards",
+          "odds": -115,
+          "sport": "nfl",
+          "matchup": "Los Angeles Rams @ Seattle Seahawks",
+          "date": "2026-12-26",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Kyren Williams",
+          "line": 20.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 251,
+      "stakeAmount": 42.5,
+      "potentialPayout": 149.18,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-high-2026-12-25",
+      "date": "2026-12-25",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "RJ Harvey Over 34.5 Receiving Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Buffalo Bills @ Denver Broncos",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "RJ Harvey",
+          "line": 34.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Khalil Shakir Over 53.5 Receiving Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Buffalo Bills @ Denver Broncos",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Khalil Shakir",
+          "line": 53.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Josh Allen Over 41.5 Rushing Yards",
+          "odds": -109,
+          "sport": "nfl",
+          "matchup": "Buffalo Bills @ Denver Broncos",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Josh Allen",
+          "line": 41.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Troy Franklin Over 7.5 Receiving Yards",
+          "odds": -109,
+          "sport": "nfl",
+          "matchup": "Buffalo Bills @ Denver Broncos",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Troy Franklin",
+          "line": 7.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Dalton Kincaid Under 42.5 Receiving Yards",
+          "odds": -111,
+          "sport": "nfl",
+          "matchup": "Buffalo Bills @ Denver Broncos",
+          "date": "2026-12-25",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Dalton Kincaid",
+          "line": 42.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 2373,
+      "stakeAmount": 5.5,
+      "potentialPayout": 136.01,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
