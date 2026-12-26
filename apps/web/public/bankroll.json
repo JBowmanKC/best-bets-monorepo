@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 743.18,
-  "totalBets": 143,
+  "totalBets": 147,
   "wins": 55,
   "losses": 86,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 5956.5,
+  "totalStaked": 6085.5,
   "totalProfit": 243.18,
   "roi": 0.0414,
   "peakBankroll": 1604.13,
@@ -5851,6 +5851,172 @@
       "profitLoss": -5.5,
       "bankrollAfter": 743.18,
       "resolvedAt": "2026-12-26T18:57:59.747Z"
+    },
+    {
+      "betId": "nfl-401873147-prop-kirkcousins-player_pass_yards-2026-12-26",
+      "date": "2026-12-26",
+      "sport": "nfl",
+      "matchup": "Washington Commanders @ Minnesota Vikings",
+      "pickLabel": "Kirk Cousins Over 244.5",
+      "odds": -114,
+      "stakeAmount": 59.5,
+      "potentialPayout": 111.69,
+      "estimatedWinPct": 0.633,
+      "impliedWinPct": 0.533,
+      "evEdge": 0.101,
+      "tier": "strong",
+      "scores": {
+        "composite": 77
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_pass_yards",
+      "playerName": "Kirk Cousins",
+      "line": 244.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "nfl-401873145-prop-jonathantaylor-player_receiving_yards-2026-12-26",
+      "date": "2026-12-26",
+      "sport": "nfl",
+      "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+      "pickLabel": "Jonathan Taylor Over 23.5",
+      "odds": -115,
+      "stakeAmount": 38.5,
+      "potentialPayout": 71.98,
+      "estimatedWinPct": 0.615,
+      "impliedWinPct": 0.535,
+      "evEdge": 0.081,
+      "tier": "strong",
+      "scores": {
+        "composite": 72
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_receiving_yards",
+      "playerName": "Jonathan Taylor",
+      "line": 23.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "parlay-safe-2026-12-26",
+      "date": "2026-12-26",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Anthony Gould Under 30.5 Receiving Yards",
+          "odds": -111,
+          "sport": "nfl",
+          "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+          "date": "2026-12-26",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Anthony Gould",
+          "line": 30.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Austin Ekeler Over 15.5 Rushing Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Washington Commanders @ Minnesota Vikings",
+          "date": "2026-12-27",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Austin Ekeler",
+          "line": 15.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 257,
+      "stakeAmount": 26,
+      "potentialPayout": 92.82,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-high-2026-12-26",
+      "date": "2026-12-26",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Austin Ekeler Over 15.5 Rushing Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Washington Commanders @ Minnesota Vikings",
+          "date": "2026-12-27",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Austin Ekeler",
+          "line": 15.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Seth McGowan Over 21.5 Rushing Yards",
+          "odds": -112,
+          "sport": "nfl",
+          "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+          "date": "2026-12-26",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Seth McGowan",
+          "line": 21.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Ben Yurosek Over 0.5 Receiving Yards",
+          "odds": -110,
+          "sport": "nfl",
+          "matchup": "Washington Commanders @ Minnesota Vikings",
+          "date": "2026-12-27",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Ben Yurosek",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Deion Burks Over 3.5 Receiving Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+          "date": "2026-12-26",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Deion Burks",
+          "line": 3.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Dohnte Meyers Over 7.5 Receiving Yards",
+          "odds": -119,
+          "sport": "nfl",
+          "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+          "date": "2026-12-26",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Dohnte Meyers",
+          "line": 7.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 2253,
+      "stakeAmount": 5,
+      "potentialPayout": 117.65,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
