@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 707.27,
+  "currentBankroll": 743.18,
   "totalBets": 143,
-  "wins": 53,
-  "losses": 84,
+  "wins": 55,
+  "losses": 86,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 5956.5,
-  "totalProfit": 207.27,
-  "roi": 0.0362,
+  "totalProfit": 243.18,
+  "roi": 0.0414,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
     "eliteWinRate": 0.6667,
-    "strongWinRate": 0.5227,
+    "strongWinRate": 0.5435,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.0961,
+    "nflRoi": 0.1115,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 1,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-25T19:57:17.055Z",
-    "totalResultsTracked": 139
+    "lastCalibrated": "2026-12-26T18:57:59.748Z",
+    "totalResultsTracked": 143
   },
   "bets": [
     {
@@ -5696,10 +5696,10 @@
         "composite": 76
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 36.16,
+      "bankrollAfter": 743.43,
+      "resolvedAt": "2026-12-26T18:57:59.363Z",
       "propType": "player_rush_yards",
       "playerName": "Emanuel Wilson",
       "line": 46.5,
@@ -5722,10 +5722,10 @@
         "composite": 76
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 47.75,
+      "bankrollAfter": 791.18,
+      "resolvedAt": "2026-12-26T18:57:59.407Z",
       "propType": "player_rush_yards",
       "playerName": "Bo Nix",
       "line": 8.5,
@@ -5746,7 +5746,8 @@
           "propType": "player_receiving_yards",
           "playerName": "RJ Harvey",
           "line": 34.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Kyren Williams Over 20.5 Rushing Yards",
@@ -5758,17 +5759,18 @@
           "propType": "player_rush_yards",
           "playerName": "Kyren Williams",
           "line": 20.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         }
       ],
       "combinedOdds": 251,
       "stakeAmount": 42.5,
       "potentialPayout": 149.18,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -42.5,
+      "bankrollAfter": 748.68,
+      "resolvedAt": "2026-12-26T18:57:59.513Z"
     },
     {
       "betId": "parlay-high-2026-12-25",
@@ -5785,7 +5787,8 @@
           "propType": "player_receiving_yards",
           "playerName": "RJ Harvey",
           "line": 34.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Khalil Shakir Over 53.5 Receiving Yards",
@@ -5797,7 +5800,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Khalil Shakir",
           "line": 53.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Josh Allen Over 41.5 Rushing Yards",
@@ -5809,7 +5813,8 @@
           "propType": "player_rush_yards",
           "playerName": "Josh Allen",
           "line": 41.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Troy Franklin Over 7.5 Receiving Yards",
@@ -5821,7 +5826,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Troy Franklin",
           "line": 7.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Dalton Kincaid Under 42.5 Receiving Yards",
@@ -5833,17 +5839,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Dalton Kincaid",
           "line": 42.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2373,
       "stakeAmount": 5.5,
       "potentialPayout": 136.01,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -5.5,
+      "bankrollAfter": 743.18,
+      "resolvedAt": "2026-12-26T18:57:59.747Z"
     }
   ]
 }
