@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 614.18,
-  "totalBets": 147,
+  "totalBets": 153,
   "wins": 55,
   "losses": 90,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 6085.5,
+  "totalStaked": 6209,
   "totalProfit": 114.18,
   "roi": 0.019,
   "peakBankroll": 1604.13,
@@ -6024,6 +6024,233 @@
       "profitLoss": -5,
       "bankrollAfter": 614.18,
       "resolvedAt": "2026-12-27T18:58:28.008Z"
+    },
+    {
+      "betId": "nfl-401873154-prop-chrisrodriguezjr-player_rush_yards-2026-12-27",
+      "date": "2026-12-27",
+      "sport": "nfl",
+      "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+      "pickLabel": "Chris Rodriguez Jr. Over 9.5",
+      "odds": -114,
+      "stakeAmount": 32.5,
+      "potentialPayout": 61.01,
+      "estimatedWinPct": 0.696,
+      "impliedWinPct": 0.533,
+      "evEdge": 0.164,
+      "tier": "elite",
+      "scores": {
+        "composite": 92
+      },
+      "sportsbook": "FanDuel",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_rush_yards",
+      "playerName": "Chris Rodriguez Jr.",
+      "line": 9.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "nfl-401873152-prop-ashtonjeanty-player_receiving_yards-2026-12-27",
+      "date": "2026-12-27",
+      "sport": "nfl",
+      "matchup": "Tennessee Titans @ Las Vegas Raiders",
+      "pickLabel": "Ashton Jeanty Over 33.5",
+      "odds": -113,
+      "stakeAmount": 29,
+      "potentialPayout": 54.66,
+      "estimatedWinPct": 0.642,
+      "impliedWinPct": 0.531,
+      "evEdge": 0.112,
+      "tier": "elite",
+      "scores": {
+        "composite": 81
+      },
+      "sportsbook": "FanDuel",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_receiving_yards",
+      "playerName": "Ashton Jeanty",
+      "line": 33.5,
+      "recommendedSide": "over"
+    },
+    {
+      "betId": "nfl-401873153-prop-jordanwatkins-player_receiving_yards-2026-12-27",
+      "date": "2026-12-27",
+      "sport": "nfl",
+      "matchup": "San Francisco 49ers @ Kansas City Chiefs",
+      "pickLabel": "Jordan Watkins Under 32.5",
+      "odds": -113,
+      "stakeAmount": 18.5,
+      "potentialPayout": 34.87,
+      "estimatedWinPct": 0.602,
+      "impliedWinPct": 0.531,
+      "evEdge": 0.072,
+      "tier": "strong",
+      "scores": {
+        "composite": 71
+      },
+      "sportsbook": "FanDuel",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_receiving_yards",
+      "playerName": "Jordan Watkins",
+      "line": 32.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-safe-2026-12-27",
+      "date": "2026-12-27",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Bhayshul Tuten Over 69.5 Rushing Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "date": "2026-12-28",
+          "sportsbook": "FanDuel",
+          "propType": "player_rush_yards",
+          "playerName": "Bhayshul Tuten",
+          "line": 69.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Jalen Nailor Under 15.5 Receiving Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Tennessee Titans @ Las Vegas Raiders",
+          "date": "2026-12-27",
+          "sportsbook": "FanDuel",
+          "propType": "player_receiving_yards",
+          "playerName": "Jalen Nailor",
+          "line": 15.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 254,
+      "stakeAmount": 22,
+      "potentialPayout": 77.88,
+      "sportsbook": "FanDuel",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-high-2026-12-27",
+      "date": "2026-12-27",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Bhayshul Tuten Over 69.5 Rushing Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "date": "2026-12-28",
+          "sportsbook": "FanDuel",
+          "propType": "player_rush_yards",
+          "playerName": "Bhayshul Tuten",
+          "line": 69.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "J.K. Dobbins Over 31.5 Rushing Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "date": "2026-12-28",
+          "sportsbook": "FanDuel",
+          "propType": "player_rush_yards",
+          "playerName": "J.K. Dobbins",
+          "line": 31.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Javonte Williams Over 12.5 Receiving Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "date": "2026-12-28",
+          "sportsbook": "FanDuel",
+          "propType": "player_receiving_yards",
+          "playerName": "Javonte Williams",
+          "line": 12.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Calvin Ridley Under 27.5 Receiving Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Tennessee Titans @ Las Vegas Raiders",
+          "date": "2026-12-27",
+          "sportsbook": "FanDuel",
+          "propType": "player_receiving_yards",
+          "playerName": "Calvin Ridley",
+          "line": 27.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Brian Thomas Jr. Under 13.5 Receiving Yards",
+          "odds": -113,
+          "sport": "nfl",
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "date": "2026-12-28",
+          "sportsbook": "FanDuel",
+          "propType": "player_receiving_yards",
+          "playerName": "Brian Thomas Jr.",
+          "line": 13.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 2270,
+      "stakeAmount": 3.5,
+      "potentialPayout": 82.95,
+      "sportsbook": "FanDuel",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-double-2026-12-27",
+      "date": "2026-12-27",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Bhayshul Tuten Over 69.5 Rushing Yards",
+          "odds": -114,
+          "sport": "nfl",
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "date": "2026-12-28",
+          "sportsbook": "FanDuel",
+          "propType": "player_rush_yards",
+          "playerName": "Bhayshul Tuten",
+          "line": 69.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "San Francisco 49ers ML",
+          "odds": -130,
+          "sport": "nfl",
+          "matchup": "San Francisco 49ers @ Kansas City Chiefs",
+          "date": "2026-12-27",
+          "sportsbook": "FanDuel"
+        }
+      ],
+      "combinedOdds": 232,
+      "stakeAmount": 18,
+      "potentialPayout": 59.76,
+      "sportsbook": "FanDuel",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
