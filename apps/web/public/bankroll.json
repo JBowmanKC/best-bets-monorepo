@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 743.18,
+  "currentBankroll": 614.18,
   "totalBets": 147,
   "wins": 55,
-  "losses": 86,
+  "losses": 90,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 6085.5,
-  "totalProfit": 243.18,
-  "roi": 0.0414,
+  "totalProfit": 114.18,
+  "roi": 0.019,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
     "eliteWinRate": 0.6667,
-    "strongWinRate": 0.5435,
+    "strongWinRate": 0.5208,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.1115,
+    "nflRoi": 0.0896,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 1,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-26T18:57:59.748Z",
-    "totalResultsTracked": 143
+    "lastCalibrated": "2026-12-27T18:58:28.009Z",
+    "totalResultsTracked": 147
   },
   "bets": [
     {
@@ -5869,10 +5869,10 @@
         "composite": 77
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -59.5,
+      "bankrollAfter": 683.68,
+      "resolvedAt": "2026-12-27T18:58:27.702Z",
       "propType": "player_pass_yards",
       "playerName": "Kirk Cousins",
       "line": 244.5,
@@ -5895,10 +5895,10 @@
         "composite": 72
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -38.5,
+      "bankrollAfter": 645.18,
+      "resolvedAt": "2026-12-27T18:58:27.768Z",
       "propType": "player_receiving_yards",
       "playerName": "Jonathan Taylor",
       "line": 23.5,
@@ -5919,7 +5919,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Anthony Gould",
           "line": 30.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         },
         {
           "pickLabel": "Austin Ekeler Over 15.5 Rushing Yards",
@@ -5931,17 +5932,18 @@
           "propType": "player_rush_yards",
           "playerName": "Austin Ekeler",
           "line": 15.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         }
       ],
       "combinedOdds": 257,
       "stakeAmount": 26,
       "potentialPayout": 92.82,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -26,
+      "bankrollAfter": 619.18,
+      "resolvedAt": "2026-12-27T18:58:27.860Z"
     },
     {
       "betId": "parlay-high-2026-12-26",
@@ -5958,7 +5960,8 @@
           "propType": "player_rush_yards",
           "playerName": "Austin Ekeler",
           "line": 15.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Seth McGowan Over 21.5 Rushing Yards",
@@ -5970,7 +5973,8 @@
           "propType": "player_rush_yards",
           "playerName": "Seth McGowan",
           "line": 21.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Ben Yurosek Over 0.5 Receiving Yards",
@@ -5982,7 +5986,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Ben Yurosek",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Deion Burks Over 3.5 Receiving Yards",
@@ -5994,7 +5999,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Deion Burks",
           "line": 3.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Dohnte Meyers Over 7.5 Receiving Yards",
@@ -6006,17 +6012,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Dohnte Meyers",
           "line": 7.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2253,
       "stakeAmount": 5,
       "potentialPayout": 117.65,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -5,
+      "bankrollAfter": 614.18,
+      "resolvedAt": "2026-12-27T18:58:28.008Z"
     }
   ]
 }
