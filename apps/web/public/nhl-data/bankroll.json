@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 451.78,
+  "currentBankroll": 466.51,
   "totalBets": 184,
-  "wins": 77,
-  "losses": 102,
+  "wins": 80,
+  "losses": 104,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2451.5,
-  "totalProfit": -48.22,
-  "roi": -0.0201,
+  "totalProfit": -33.49,
+  "roi": -0.0137,
   "peakBankroll": 512.49,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5467,
+    "strongWinRate": 0.5584,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0937,
+    "nhlRoi": -0.0814,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-26T19:04:29.897Z",
-    "totalResultsTracked": 179
+    "lastCalibrated": "2026-12-27T19:06:29.094Z",
+    "totalResultsTracked": 184
   },
   "bets": [
     {
@@ -7308,10 +7308,10 @@
         "composite": 68
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 10.88,
+      "bankrollAfter": 462.66,
+      "resolvedAt": "2026-12-27T19:06:28.661Z",
       "propType": "player_points",
       "playerName": "Zach Benson",
       "line": 0.5,
@@ -7334,10 +7334,10 @@
         "composite": 69
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 5.67,
+      "bankrollAfter": 468.33,
+      "resolvedAt": "2026-12-27T19:06:28.714Z",
       "propType": "player_assists",
       "playerName": "Jonathan Marchessault",
       "line": 0.5,
@@ -7358,7 +7358,8 @@
           "propType": "player_points",
           "playerName": "Dougie Hamilton",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Matias Maccelli Under 0.5 Points",
@@ -7370,17 +7371,18 @@
           "propType": "player_points",
           "playerName": "Matias Maccelli",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 168,
       "stakeAmount": 9,
       "potentialPayout": 24.12,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -9,
+      "bankrollAfter": 459.33,
+      "resolvedAt": "2026-12-27T19:06:28.931Z"
     },
     {
       "betId": "parlay-high-2026-12-26",
@@ -7397,7 +7399,8 @@
           "propType": "player_points",
           "playerName": "Kirby Dach",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Arseny Gritsyuk Over 0.5 Points",
@@ -7409,7 +7412,8 @@
           "propType": "player_points",
           "playerName": "Arseny Gritsyuk",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Timo Meier Over 0.5 Points",
@@ -7421,7 +7425,8 @@
           "propType": "player_points",
           "playerName": "Timo Meier",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Boston Bruins ML",
@@ -7429,7 +7434,8 @@
           "sport": "nhl",
           "matchup": "New York Islanders @ Boston Bruins",
           "date": "2026-12-27",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "win"
         },
         {
           "pickLabel": "New Jersey Devils ML",
@@ -7437,17 +7443,18 @@
           "sport": "nhl",
           "matchup": "New Jersey Devils @ Buffalo Sabres",
           "date": "2026-12-27",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "loss"
         }
       ],
       "combinedOdds": 2868,
       "stakeAmount": 2.5,
       "potentialPayout": 74.2,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -2.5,
+      "bankrollAfter": 456.83,
+      "resolvedAt": "2026-12-27T19:06:29.066Z"
     },
     {
       "betId": "parlay-double-2026-12-26",
@@ -7464,7 +7471,8 @@
           "propType": "player_points",
           "playerName": "Dougie Hamilton",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Nashville Predators ML",
@@ -7472,17 +7480,18 @@
           "sport": "nhl",
           "matchup": "Detroit Red Wings @ Nashville Predators",
           "date": "2026-12-27",
-          "sportsbook": "DraftKings"
+          "sportsbook": "DraftKings",
+          "result": "win"
         }
       ],
       "combinedOdds": 176,
       "stakeAmount": 5.5,
       "potentialPayout": 15.18,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 9.68,
+      "bankrollAfter": 466.51,
+      "resolvedAt": "2026-12-27T19:06:29.093Z"
     }
   ]
 }
