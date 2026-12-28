@@ -1765,9 +1765,17 @@ function emptyParlay(id: Parlay["id"], label: string, emoji: string): Parlay {
 function selectDailyBets(allPicks: BetPick[], allPropPicks: PropPick[], bankroll: number): DailyBetsResult {
   const bestBets = selectBestBets(allPicks, allPropPicks);
 
+  // Each parlay excludes every leg already committed by an earlier one in
+  // this same sequence (not just the best-bet singles) — otherwise the
+  // "three different risk profiles" are an illusion: a leg repeated across
+  // Safe, High Odds and Double Up isn't three independent bets, it's one bet
+  // that busts all three parlays at once the moment it misses (found live
+  // 2026-12-27: Bhayshul Tuten's rushing-yards leg was in all three, and
+  // when it lost, so did every parlay). Each builder still falls back to its
+  // full eligible pool when exclusion would leave too few legs to work with.
   const safeLegs = selectSafeParlayLegs(allPicks, allPropPicks, bestBets);
-  const highLegs = selectHighOddsParlayLegs(allPicks, allPropPicks, bestBets);
-  const doubleLegs = selectDoubleUpParlayLegs(allPicks, allPropPicks, bestBets, safeLegs);
+  const highLegs = selectHighOddsParlayLegs(allPicks, allPropPicks, [...bestBets, ...safeLegs]);
+  const doubleLegs = selectDoubleUpParlayLegs(allPicks, allPropPicks, [...bestBets, ...safeLegs, ...highLegs], safeLegs);
 
   const safeParlay = safeLegs.length >= 2
     ? buildCommittedParlay(safeLegs, computeParlayStake(safeLegs, bankroll, 1), { id: "safe", label: "💚 Safe Parlay", emoji: "💚" })
