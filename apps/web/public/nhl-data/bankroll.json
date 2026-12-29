@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 466.51,
-  "totalBets": 184,
+  "totalBets": 187,
   "wins": 80,
   "losses": 104,
   "pushes": 0,
   "voids": 0,
-  "totalStaked": 2451.5,
+  "totalStaked": 2486.5,
   "totalProfit": -33.49,
   "roi": -0.0137,
   "peakBankroll": 512.49,
@@ -7492,6 +7492,146 @@
       "profitLoss": 9.68,
       "bankrollAfter": 466.51,
       "resolvedAt": "2026-12-27T19:06:29.093Z"
+    },
+    {
+      "betId": "nhl-401893022-prop-ryanmcleod-player_points-2026-12-29",
+      "date": "2026-12-29",
+      "sport": "nhl",
+      "matchup": "Detroit Red Wings @ New York Rangers",
+      "pickLabel": "Ryan McLeod Under 0.5",
+      "odds": -195,
+      "stakeAmount": 17,
+      "potentialPayout": 25.72,
+      "estimatedWinPct": 0.701,
+      "impliedWinPct": 0.661,
+      "evEdge": 0.04,
+      "tier": "strong",
+      "scores": {
+        "composite": 70
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_points",
+      "playerName": "Ryan McLeod",
+      "line": 0.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-safe-2026-12-29",
+      "date": "2026-12-29",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Adam Fox Under 1.5 Shots on Goal",
+          "odds": -110,
+          "sport": "nhl",
+          "matchup": "Detroit Red Wings @ New York Rangers",
+          "date": "2026-12-30",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Adam Fox",
+          "line": 1.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Jake Sanderson Under 0.5 Assists",
+          "odds": -145,
+          "sport": "nhl",
+          "matchup": "Dallas Stars @ Ottawa Senators",
+          "date": "2026-12-30",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Jake Sanderson",
+          "line": 0.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 223,
+      "stakeAmount": 15.5,
+      "potentialPayout": 50.07,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-high-2026-12-29",
+      "date": "2026-12-29",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Wyatt Johnston Over 0.5 Points",
+          "odds": -160,
+          "sport": "nhl",
+          "matchup": "Dallas Stars @ Ottawa Senators",
+          "date": "2026-12-30",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Wyatt Johnston",
+          "line": 0.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Adam Fox Under 1.5 Shots on Goal",
+          "odds": -110,
+          "sport": "nhl",
+          "matchup": "Detroit Red Wings @ New York Rangers",
+          "date": "2026-12-30",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Adam Fox",
+          "line": 1.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Vladislav Gavrikov Under 1.5 Shots on Goal",
+          "odds": -135,
+          "sport": "nhl",
+          "matchup": "Detroit Red Wings @ New York Rangers",
+          "date": "2026-12-30",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Vladislav Gavrikov",
+          "line": 1.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Jake Sanderson Under 0.5 Assists",
+          "odds": -145,
+          "sport": "nhl",
+          "matchup": "Dallas Stars @ Ottawa Senators",
+          "date": "2026-12-30",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Jake Sanderson",
+          "line": 0.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Thomas Chabot Under 1.5 Shots on Goal",
+          "odds": -140,
+          "sport": "nhl",
+          "matchup": "Dallas Stars @ Ottawa Senators",
+          "date": "2026-12-30",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Thomas Chabot",
+          "line": 1.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 1464,
+      "stakeAmount": 2.5,
+      "potentialPayout": 39.1,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
