@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 466.51,
+  "currentBankroll": 481.58,
   "totalBets": 193,
-  "wins": 80,
-  "losses": 104,
+  "wins": 81,
+  "losses": 106,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2579.5,
-  "totalProfit": -33.49,
-  "roi": -0.0137,
+  "totalProfit": -18.42,
+  "roi": -0.0074,
   "peakBankroll": 512.49,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5584,
+    "strongWinRate": 0.5513,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.0814,
+    "nhlRoi": -0.091,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
     "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-29T21:30:18.665Z",
-    "totalResultsTracked": 184
+    "lastCalibrated": "2026-12-30T20:52:12.529Z",
+    "totalResultsTracked": 187
   },
   "bets": [
     {
@@ -7510,10 +7510,10 @@
         "composite": 70
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -17,
+      "bankrollAfter": 449.51,
+      "resolvedAt": "2026-12-30T20:52:12.053Z",
       "propType": "player_points",
       "playerName": "Ryan McLeod",
       "line": 0.5,
@@ -7534,7 +7534,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Adam Fox",
           "line": 1.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Jake Sanderson Under 0.5 Assists",
@@ -7546,17 +7547,18 @@
           "propType": "player_assists",
           "playerName": "Jake Sanderson",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 223,
       "stakeAmount": 15.5,
       "potentialPayout": 50.07,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 34.57,
+      "bankrollAfter": 484.08,
+      "resolvedAt": "2026-12-30T20:52:12.241Z"
     },
     {
       "betId": "parlay-high-2026-12-29",
@@ -7573,7 +7575,8 @@
           "propType": "player_points",
           "playerName": "Wyatt Johnston",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Adam Fox Under 1.5 Shots on Goal",
@@ -7585,7 +7588,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Adam Fox",
           "line": 1.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Vladislav Gavrikov Under 1.5 Shots on Goal",
@@ -7597,7 +7601,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Vladislav Gavrikov",
           "line": 1.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Jake Sanderson Under 0.5 Assists",
@@ -7609,7 +7614,8 @@
           "propType": "player_assists",
           "playerName": "Jake Sanderson",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         },
         {
           "pickLabel": "Thomas Chabot Under 1.5 Shots on Goal",
@@ -7621,17 +7627,18 @@
           "propType": "player_shots_on_goal",
           "playerName": "Thomas Chabot",
           "line": 1.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "loss"
         }
       ],
       "combinedOdds": 1464,
       "stakeAmount": 2.5,
       "potentialPayout": 39.1,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -2.5,
+      "bankrollAfter": 481.58,
+      "resolvedAt": "2026-12-30T20:52:12.455Z"
     },
     {
       "betId": "nhl-401893034-prop-adriankempe-player_points-2026-12-30",
