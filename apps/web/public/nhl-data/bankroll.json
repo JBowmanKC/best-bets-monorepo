@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 481.58,
+  "currentBankroll": 521.56,
   "totalBets": 193,
-  "wins": 81,
-  "losses": 106,
+  "wins": 84,
+  "losses": 109,
   "pushes": 0,
   "voids": 0,
   "totalStaked": 2579.5,
-  "totalProfit": -18.42,
-  "roi": -0.0074,
-  "peakBankroll": 512.49,
+  "totalProfit": 21.56,
+  "roi": 0.0084,
+  "peakBankroll": 521.56,
   "lowestBankroll": 265.38,
   "calibration": {
     "eliteWinRate": 0.5882,
-    "strongWinRate": 0.5513,
+    "strongWinRate": 0.5432,
     "valueWinRate": null,
     "mlbRoi": null,
     "nflRoi": null,
-    "nhlRoi": -0.091,
+    "nhlRoi": -0.1037,
     "ncaafRoi": null,
     "wpScoreMultiplier": 0.9,
-    "evScoreMultiplier": 0.92,
-    "lastCalibrated": "2026-12-30T20:52:12.529Z",
-    "totalResultsTracked": 187
+    "evScoreMultiplier": 1,
+    "lastCalibrated": "2026-12-31T21:01:07.997Z",
+    "totalResultsTracked": 193
   },
   "bets": [
     {
@@ -7657,10 +7657,10 @@
         "composite": 76
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -21,
+      "bankrollAfter": 460.58,
+      "resolvedAt": "2026-12-31T21:01:07.653Z",
       "propType": "player_points",
       "playerName": "Adrian Kempe",
       "line": 0.5,
@@ -7683,10 +7683,10 @@
         "composite": 74
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 10,
+      "bankrollAfter": 470.58,
+      "resolvedAt": "2026-12-31T21:01:07.716Z",
       "propType": "player_shots_on_goal",
       "playerName": "Aliaksei Protas",
       "line": 1.5,
@@ -7709,10 +7709,10 @@
         "composite": 73
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "loss",
+      "profitLoss": -15.5,
+      "bankrollAfter": 455.08,
+      "resolvedAt": "2026-12-31T21:01:07.765Z",
       "propType": "player_shots_on_goal",
       "playerName": "Aleksander Barkov",
       "line": 1.5,
@@ -7733,7 +7733,8 @@
           "propType": "player_points",
           "playerName": "Alex Laferriere",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Ilya Protas Over 1.5 Shots on Goal",
@@ -7745,17 +7746,18 @@
           "propType": "player_shots_on_goal",
           "playerName": "Ilya Protas",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 253,
       "stakeAmount": 21.5,
       "potentialPayout": 75.9,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 54.4,
+      "bankrollAfter": 509.48,
+      "resolvedAt": "2026-12-31T21:01:07.828Z"
     },
     {
       "betId": "parlay-high-2026-12-30",
@@ -7772,7 +7774,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Ilya Protas",
           "line": 1.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Tage Thompson Over 3.5 Shots on Goal",
@@ -7784,7 +7787,8 @@
           "propType": "player_shots_on_goal",
           "playerName": "Tage Thompson",
           "line": 3.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Alex Laferriere Over 0.5 Points",
@@ -7796,7 +7800,8 @@
           "propType": "player_points",
           "playerName": "Alex Laferriere",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Artemi Panarin Over 0.5 Assists",
@@ -7808,7 +7813,8 @@
           "propType": "player_assists",
           "playerName": "Artemi Panarin",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Trevor Moore Under 0.5 Points",
@@ -7820,17 +7826,18 @@
           "propType": "player_points",
           "playerName": "Trevor Moore",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 1670,
       "stakeAmount": 3,
       "potentialPayout": 53.1,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -3,
+      "bankrollAfter": 506.48,
+      "resolvedAt": "2026-12-31T21:01:07.950Z"
     },
     {
       "betId": "parlay-double-2026-12-30",
@@ -7847,7 +7854,8 @@
           "propType": "player_points",
           "playerName": "Alex Laferriere",
           "line": 0.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Matias Maccelli Under 0.5 Assists",
@@ -7859,17 +7867,18 @@
           "propType": "player_assists",
           "playerName": "Matias Maccelli",
           "line": 0.5,
-          "recommendedSide": "under"
+          "recommendedSide": "under",
+          "result": "win"
         }
       ],
       "combinedOdds": 104,
       "stakeAmount": 14.5,
       "potentialPayout": 29.58,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "win",
+      "profitLoss": 15.08,
+      "bankrollAfter": 521.56,
+      "resolvedAt": "2026-12-31T21:01:07.996Z"
     }
   ]
 }
