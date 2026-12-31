@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 580.21,
-  "totalBets": 153,
+  "totalBets": 155,
   "wins": 57,
   "losses": 94,
   "pushes": 0,
   "voids": 2,
-  "totalStaked": 6209,
+  "totalStaked": 6230,
   "totalProfit": 80.21,
   "roi": 0.0131,
   "peakBankroll": 1604.13,
@@ -6260,6 +6260,107 @@
       "profitLoss": -18,
       "bankrollAfter": 580.21,
       "resolvedAt": "2026-12-28T19:31:30.103Z"
+    },
+    {
+      "betId": "nfl-401873156-prop-derrickhenry-player_receiving_yards-2026-12-31",
+      "date": "2026-12-31",
+      "sport": "nfl",
+      "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+      "pickLabel": "Derrick Henry Under 8.5",
+      "odds": -121,
+      "stakeAmount": 18.5,
+      "potentialPayout": 33.79,
+      "estimatedWinPct": 0.596,
+      "impliedWinPct": 0.548,
+      "evEdge": 0.048,
+      "tier": "strong",
+      "scores": {
+        "composite": 73
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_receiving_yards",
+      "playerName": "Derrick Henry",
+      "line": 8.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-high-2026-12-31",
+      "date": "2026-12-31",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Justice Hill Over 38.5 Rushing Yards",
+          "odds": -112,
+          "sport": "nfl",
+          "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_rush_yards",
+          "playerName": "Justice Hill",
+          "line": 38.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Ja'Kobi Lane Over 50.5 Receiving Yards",
+          "odds": -111,
+          "sport": "nfl",
+          "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Ja'Kobi Lane",
+          "line": 50.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Andrei Iosivas Over 9.5 Receiving Yards",
+          "odds": -115,
+          "sport": "nfl",
+          "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Andrei Iosivas",
+          "line": 9.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Samaje Perine Over 8.5 Receiving Yards",
+          "odds": -119,
+          "sport": "nfl",
+          "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Samaje Perine",
+          "line": 8.5,
+          "recommendedSide": "over"
+        },
+        {
+          "pickLabel": "Chase Brown Over 21.5 Receiving Yards",
+          "odds": -116,
+          "sport": "nfl",
+          "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_receiving_yards",
+          "playerName": "Chase Brown",
+          "line": 21.5,
+          "recommendedSide": "over"
+        }
+      ],
+      "combinedOdds": 2205,
+      "stakeAmount": 2.5,
+      "potentialPayout": 57.63,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
