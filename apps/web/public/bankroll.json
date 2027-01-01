@@ -1,28 +1,28 @@
 {
   "initialBankroll": 500,
-  "currentBankroll": 580.21,
+  "currentBankroll": 593,
   "totalBets": 155,
-  "wins": 57,
-  "losses": 94,
+  "wins": 58,
+  "losses": 95,
   "pushes": 0,
   "voids": 2,
   "totalStaked": 6230,
-  "totalProfit": 80.21,
-  "roi": 0.0131,
+  "totalProfit": 93,
+  "roi": 0.0151,
   "peakBankroll": 1604.13,
   "lowestBankroll": 386.8,
   "calibration": {
     "eliteWinRate": 0.6585,
-    "strongWinRate": 0.5306,
+    "strongWinRate": 0.54,
     "valueWinRate": null,
     "mlbRoi": null,
-    "nflRoi": 0.09,
+    "nflRoi": 0.0927,
     "nhlRoi": null,
     "ncaafRoi": null,
     "wpScoreMultiplier": 1,
     "evScoreMultiplier": 1,
-    "lastCalibrated": "2026-12-31T20:58:06.225Z",
-    "totalResultsTracked": 153
+    "lastCalibrated": "2027-01-01T21:23:32.097Z",
+    "totalResultsTracked": 155
   },
   "bets": [
     {
@@ -6278,10 +6278,10 @@
         "composite": 73
       },
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null,
+      "result": "win",
+      "profitLoss": 15.29,
+      "bankrollAfter": 595.5,
+      "resolvedAt": "2027-01-01T21:23:31.842Z",
       "propType": "player_receiving_yards",
       "playerName": "Derrick Henry",
       "line": 8.5,
@@ -6302,7 +6302,8 @@
           "propType": "player_rush_yards",
           "playerName": "Justice Hill",
           "line": 38.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Ja'Kobi Lane Over 50.5 Receiving Yards",
@@ -6314,7 +6315,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Ja'Kobi Lane",
           "line": 50.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "loss"
         },
         {
           "pickLabel": "Andrei Iosivas Over 9.5 Receiving Yards",
@@ -6326,7 +6328,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Andrei Iosivas",
           "line": 9.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Samaje Perine Over 8.5 Receiving Yards",
@@ -6338,7 +6341,8 @@
           "propType": "player_receiving_yards",
           "playerName": "Samaje Perine",
           "line": 8.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         },
         {
           "pickLabel": "Chase Brown Over 21.5 Receiving Yards",
@@ -6350,17 +6354,18 @@
           "propType": "player_receiving_yards",
           "playerName": "Chase Brown",
           "line": 21.5,
-          "recommendedSide": "over"
+          "recommendedSide": "over",
+          "result": "win"
         }
       ],
       "combinedOdds": 2205,
       "stakeAmount": 2.5,
       "potentialPayout": 57.63,
       "sportsbook": "DraftKings",
-      "result": "pending",
-      "profitLoss": null,
-      "bankrollAfter": null,
-      "resolvedAt": null
+      "result": "loss",
+      "profitLoss": -2.5,
+      "bankrollAfter": 593,
+      "resolvedAt": "2027-01-01T21:23:32.096Z"
     }
   ]
 }
