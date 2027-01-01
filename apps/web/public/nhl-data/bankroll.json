@@ -1,12 +1,12 @@
 {
   "initialBankroll": 500,
   "currentBankroll": 521.56,
-  "totalBets": 193,
+  "totalBets": 197,
   "wins": 84,
   "losses": 109,
   "pushes": 0,
   "voids": 0,
-  "totalStaked": 2579.5,
+  "totalStaked": 2610,
   "totalProfit": 21.56,
   "roi": 0.0084,
   "peakBankroll": 521.56,
@@ -7879,6 +7879,172 @@
       "profitLoss": 15.08,
       "bankrollAfter": 521.56,
       "resolvedAt": "2026-12-31T21:01:07.996Z"
+    },
+    {
+      "betId": "nhl-401893044-prop-dougiehamilton-player_assists-2027-01-01",
+      "date": "2027-01-01",
+      "sport": "nhl",
+      "matchup": "New Jersey Devils @ Anaheim Ducks",
+      "pickLabel": "Dougie Hamilton Under 0.5",
+      "odds": -180,
+      "stakeAmount": 12.5,
+      "potentialPayout": 19.44,
+      "estimatedWinPct": 0.671,
+      "impliedWinPct": 0.643,
+      "evEdge": 0.028,
+      "tier": "strong",
+      "scores": {
+        "composite": 70
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_assists",
+      "playerName": "Dougie Hamilton",
+      "line": 0.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "nhl-401893045-prop-traviskonecny-player_shots_on_goal-2027-01-01",
+      "date": "2027-01-01",
+      "sport": "nhl",
+      "matchup": "Philadelphia Flyers @ San Jose Sharks",
+      "pickLabel": "Travis Konecny Under 2.5",
+      "odds": -195,
+      "stakeAmount": 10,
+      "potentialPayout": 15.13,
+      "estimatedWinPct": 0.682,
+      "impliedWinPct": 0.661,
+      "evEdge": 0.021,
+      "tier": "strong",
+      "scores": {
+        "composite": 68
+      },
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null,
+      "propType": "player_shots_on_goal",
+      "playerName": "Travis Konecny",
+      "line": 2.5,
+      "recommendedSide": "under"
+    },
+    {
+      "betId": "parlay-safe-2027-01-01",
+      "date": "2027-01-01",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Nico Hischier Under 0.5 Assists",
+          "odds": -185,
+          "sport": "nhl",
+          "matchup": "New Jersey Devils @ Anaheim Ducks",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Nico Hischier",
+          "line": 0.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Travis Sanheim Under 0.5 Points",
+          "odds": -240,
+          "sport": "nhl",
+          "matchup": "Philadelphia Flyers @ San Jose Sharks",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Travis Sanheim",
+          "line": 0.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 118,
+      "stakeAmount": 6.5,
+      "potentialPayout": 14.17,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
+    },
+    {
+      "betId": "parlay-high-2027-01-01",
+      "date": "2027-01-01",
+      "betType": "parlay",
+      "parlayLegs": [
+        {
+          "pickLabel": "Mikael Granlund Under 0.5 Assists",
+          "odds": -180,
+          "sport": "nhl",
+          "matchup": "New Jersey Devils @ Anaheim Ducks",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Mikael Granlund",
+          "line": 0.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Ryan Poehling Under 1.5 Shots on Goal",
+          "odds": -175,
+          "sport": "nhl",
+          "matchup": "New Jersey Devils @ Anaheim Ducks",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_shots_on_goal",
+          "playerName": "Ryan Poehling",
+          "line": 1.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Nico Hischier Under 0.5 Assists",
+          "odds": -185,
+          "sport": "nhl",
+          "matchup": "New Jersey Devils @ Anaheim Ducks",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_assists",
+          "playerName": "Nico Hischier",
+          "line": 0.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Travis Sanheim Under 0.5 Points",
+          "odds": -240,
+          "sport": "nhl",
+          "matchup": "Philadelphia Flyers @ San Jose Sharks",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Travis Sanheim",
+          "line": 0.5,
+          "recommendedSide": "under"
+        },
+        {
+          "pickLabel": "Jack Hughes Under 1.5 Points",
+          "odds": -185,
+          "sport": "nhl",
+          "matchup": "New Jersey Devils @ Anaheim Ducks",
+          "date": "2027-01-01",
+          "sportsbook": "DraftKings",
+          "propType": "player_points",
+          "playerName": "Jack Hughes",
+          "line": 1.5,
+          "recommendedSide": "under"
+        }
+      ],
+      "combinedOdds": 722,
+      "stakeAmount": 1.5,
+      "potentialPayout": 12.33,
+      "sportsbook": "DraftKings",
+      "result": "pending",
+      "profitLoss": null,
+      "bankrollAfter": null,
+      "resolvedAt": null
     }
   ]
 }
